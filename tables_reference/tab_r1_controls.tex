@@ -1,0 +1,37 @@
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+ & & \multicolumn{3}{c}{$\alpha=0.10$} & \multicolumn{3}{c}{$\alpha=0.20$} & \multicolumn{3}{c}{$\alpha=0.30$}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}
+Set. & Family or controller & Cert. & Hit & Cost & Cert. & Hit & Cost & Cert. & Hit & Cost\\
+\midrule
+M & SAC blend, ideal load (retrained) & 29\% & 42\% & 0.982 & 100\% & 100\% & 0.932 & 100\% & 100\% & 0.851 \\
+ & SAC blend, estimated load & 12\% & 20\% & 0.968 & 100\% & 100\% & 0.909 & 100\% & 100\% & 0.857 \\
+ & SAC blend, estimate $\times0.85$ in Jul--Aug & 12\% & 100\% & 0.865 & 67\% & 100\% & 0.854 & 100\% & 100\% & 0.814 \\
+ & SAC blend, estimate $\times1.15$ in Jul--Aug & 0\% & -- & -- & 31\% & 100\% & 1.007 & 90\% & 100\% & 0.927 \\
+ & Scaled anchor, estimated load & 12\% & 20\% & 0.968 & 100\% & 100\% & 0.919 & 100\% & 100\% & 0.852 \\
+ & Cost-reward SAC blend & 29\% & 42\% & 0.989 & 100\% & 100\% & 0.929 & 100\% & 100\% & 0.845 \\
+ & Lagrangian family, recalibrated & 29\% & 42\% & 1.000 & 100\% & 100\% & 1.000 & 100\% & 100\% & 0.999 \\
+ & Lagrangian SAC, $\tau=0.05$, unchanged & \multicolumn{9}{l}{mean weekly risk 0.414, worst building 0.778, cost 0.711} \\
+ & Lagrangian SAC, $\tau=0.10$, unchanged & \multicolumn{9}{l}{mean weekly risk 0.436, worst building 0.823, cost 0.706} \\
+ & Lagrangian SAC, $\tau=0.30$, unchanged & \multicolumn{9}{l}{mean weekly risk 0.635, worst building 0.959, cost 0.632} \\
+ & Anchor, ideal load & \multicolumn{9}{l}{mean weekly risk 0.140, worst building 0.486, cost 1.000} \\
+ & Anchor, estimated load & \multicolumn{9}{l}{mean weekly risk 0.106, worst building 0.332, cost 0.967} \\
+ & Grid-only SAC & \multicolumn{9}{l}{mean weekly risk 0.993, worst building 1.000, cost 0.375} \\
+ & Cost-reward SAC & \multicolumn{9}{l}{mean weekly risk 0.997, worst building 1.000, cost 0.376} \\
+\midrule
+T & SAC blend, ideal load (retrained) & 100\% & 78\% & 0.891 & 100\% & 67\% & 0.824 & 100\% & 67\% & 0.761 \\
+ & SAC blend, estimated load & 17\% & 14\% & 0.900 & 100\% & 87\% & 0.843 & 100\% & 71\% & 0.779 \\
+ & SAC blend, estimate $\times0.85$ in Jul--Aug & 0\% & -- & -- & 0\% & -- & -- & 0\% & -- & -- \\
+ & SAC blend, estimate $\times1.15$ in Jul--Aug & 38\% & 72\% & 0.895 & 100\% & 92\% & 0.822 & 100\% & 94\% & 0.754 \\
+ & Scaled anchor, estimated load & 17\% & 14\% & 0.900 & 100\% & 100\% & 0.900 & 100\% & 88\% & 0.895 \\
+ & Cost-reward SAC blend & 100\% & 86\% & 0.926 & 100\% & 100\% & 0.885 & 100\% & 72\% & 0.863 \\
+ & Lagrangian family, recalibrated & 100\% & 100\% & 0.934 & 100\% & 100\% & 0.934 & 100\% & 91\% & 0.912 \\
+ & Lagrangian SAC, $\tau=0.05$, unchanged & \multicolumn{9}{l}{mean weekly risk 0.393, worst building 0.800, cost 0.727} \\
+ & Lagrangian SAC, $\tau=0.10$, unchanged & \multicolumn{9}{l}{mean weekly risk 0.422, worst building 0.828, cost 0.714} \\
+ & Lagrangian SAC, $\tau=0.30$, unchanged & \multicolumn{9}{l}{mean weekly risk 0.562, worst building 0.917, cost 0.633} \\
+ & Anchor, ideal load & \multicolumn{9}{l}{mean weekly risk 0.028, worst building 0.266, cost 0.934} \\
+ & Anchor, estimated load & \multicolumn{9}{l}{mean weekly risk 0.116, worst building 0.673, cost 0.900} \\
+ & Grid-only SAC & \multicolumn{9}{l}{mean weekly risk 0.767, worst building 1.000, cost 0.393} \\
+ & Cost-reward SAC & \multicolumn{9}{l}{mean weekly risk 0.983, worst building 1.000, cost 0.469} \\
+\bottomrule
+\end{tabular}

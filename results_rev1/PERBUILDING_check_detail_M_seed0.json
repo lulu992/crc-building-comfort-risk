@@ -1,0 +1,127 @@
+{
+ "setting": "M",
+ "seed": 0,
+ "model": {
+  "path": "rev1/models/M_seed0_grid.pkl",
+  "mtime": "Wed Nov 18 10:10:09 2026",
+  "meta": {
+   "setting": "M",
+   "seed": 0,
+   "kind": "grid",
+   "train_episodes": 25,
+   "train_period": [
+    "citylearn_challenge_2023_phase_3_1",
+    0,
+    720
+   ],
+   "reward": "SolarPenaltyReward",
+   "train_seconds": 3891.7156364917755,
+   "git_commit": "b206e7a037d1db70584e1f7cd8897e4daf58c691"
+  }
+ },
+ "P1_vs_cf_lam5": {
+  "occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "viol_occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "cost": {
+   "equal": false,
+   "max_abs": 2.9802322387695312e-08,
+   "max_rel": 4.295453712880578e-08
+  },
+  "cost_ref": {
+   "equal": false,
+   "max_abs": 3.1495094532374424e-08,
+   "max_rel": 2.213708330265323e-08
+  },
+  "week_cost_ratio_max_abs": 1.942361937956605e-09
+ },
+ "P4_vs_cf_lam5": {
+  "occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "viol_occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "cost": {
+   "equal": false,
+   "max_abs": 2.9802322387695312e-08,
+   "max_rel": 4.295453712880578e-08
+  },
+  "cost_ref": {
+   "equal": false,
+   "max_abs": 3.1495094532374424e-08,
+   "max_rel": 2.213708330265323e-08
+  },
+  "week_cost_ratio_max_abs": 1.942361937956605e-09
+ },
+ "Q_vs_P1": {
+  "occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "viol_occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "cost": {
+   "equal": true,
+   "max_abs": 0.0,
+   "max_rel": 0.0
+  },
+  "cost_ref": {
+   "equal": true,
+   "max_abs": 0.0,
+   "max_rel": 0.0
+  },
+  "week_cost_ratio_max_abs": 0.0
+ },
+ "P4_vs_P1": {
+  "occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "viol_occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "cost": {
+   "equal": true,
+   "max_abs": 0.0,
+   "max_rel": 0.0
+  },
+  "cost_ref": {
+   "equal": true,
+   "max_abs": 0.0,
+   "max_rel": 0.0
+  },
+  "week_cost_ratio_max_abs": 0.0
+ },
+ "Z1_vs_cf_lam0": {
+  "occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "viol_occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "cost": {
+   "equal": false,
+   "max_abs": 3.0617229640483856e-08,
+   "max_rel": 9.879088804768331e-08
+  },
+  "cost_ref": {
+   "equal": false,
+   "max_abs": 5.313158046860167e-08,
+   "max_rel": 3.204162944579657e-08
+  },
+  "week_cost_ratio_max_abs": 1.879533362281194e-09
+ }
+}

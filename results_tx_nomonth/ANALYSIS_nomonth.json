@@ -1,0 +1,1177 @@
+{
+ "window_W": 14,
+ "horizon": 7,
+ "with_month": {
+  "cw_sac": {
+   "n_seeds": 10,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "mean": {
+    "risk_july": 0.929685390487592,
+    "risk_aug": 0.9510879839971255,
+    "worst_bldg_aug": 0.9995967741935484,
+    "cost_aug": 1.1452781909575134,
+    "week_risk_mean": 0.9348304463046736,
+    "week_share_le_0.1": 0.0,
+    "week_share_le_0.2": 0.0
+   },
+   "range": {
+    "risk_july": [
+     0.9160651848727215,
+     0.9565222297170276
+    ],
+    "risk_aug": [
+     0.9354202240606521,
+     0.9771406218006372
+    ],
+    "worst_bldg_aug": [
+     0.9986559139784946,
+     1.0
+    ],
+    "cost_aug": [
+     0.9149584492403352,
+     1.3573135575939876
+    ],
+    "week_risk_mean": [
+     0.9174059767891067,
+     0.9665530185169684
+    ],
+    "week_share_le_0.1": [
+     0.0,
+     0.0
+    ],
+    "week_share_le_0.2": [
+     0.0,
+     0.0
+    ]
+   },
+   "per_seed": [
+    {
+     "seed": 0,
+     "risk_july": 0.9256937675281979,
+     "risk_aug": 0.9503496350120603,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.2302791255914773,
+     "week_risk_mean": 0.9320611172234301,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0
+    },
+    {
+     "seed": 1,
+     "risk_july": 0.9293623281246491,
+     "risk_aug": 0.9713050386912111,
+     "worst_bldg_aug": 1.0,
+     "cost_aug": 0.9894936267241476,
+     "week_risk_mean": 0.9513245931802665,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0
+    },
+    {
+     "seed": 2,
+     "risk_july": 0.9160651848727215,
+     "risk_aug": 0.9354202240606521,
+     "worst_bldg_aug": 1.0,
+     "cost_aug": 1.1039927111140608,
+     "week_risk_mean": 0.917505183138313,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0
+    },
+    {
+     "seed": 3,
+     "risk_july": 0.9341387238642519,
+     "risk_aug": 0.959695971866164,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.1455884260375517,
+     "week_risk_mean": 0.9418274859092302,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0
+    },
+    {
+     "seed": 4,
+     "risk_july": 0.9357888790104627,
+     "risk_aug": 0.9393637417106337,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.0790102390255698,
+     "week_risk_mean": 0.9293316770176819,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0
+    },
+    {
+     "seed": 5,
+     "risk_july": 0.9565222297170276,
+     "risk_aug": 0.9771406218006372,
+     "worst_bldg_aug": 1.0,
+     "cost_aug": 0.9149584492403352,
+     "week_risk_mean": 0.9665530185169684,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0
+    },
+    {
+     "seed": 6,
+     "risk_july": 0.9193251778600988,
+     "risk_aug": 0.9354202240606521,
+     "worst_bldg_aug": 1.0,
+     "cost_aug": 1.3573135575939876,
+     "week_risk_mean": 0.9174059767891067,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0
+    },
+    {
+     "seed": 7,
+     "risk_july": 0.9285054007709039,
+     "risk_aug": 0.9393728519077766,
+     "worst_bldg_aug": 1.0,
+     "cost_aug": 1.2302755406691461,
+     "week_risk_mean": 0.9278505852016481,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0
+    },
+    {
+     "seed": 8,
+     "risk_july": 0.9233294220288628,
+     "risk_aug": 0.950377170538876,
+     "worst_bldg_aug": 1.0,
+     "cost_aug": 1.199939000531569,
+     "week_risk_mean": 0.9317562578542868,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0
+    },
+    {
+     "seed": 9,
+     "risk_july": 0.9281227910987432,
+     "risk_aug": 0.9524343603225921,
+     "worst_bldg_aug": 1.0,
+     "cost_aug": 1.2019312330472869,
+     "week_risk_mean": 0.9326885682158035,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0
+    }
+   ]
+  },
+  "lagr_0.1": {
+   "n_seeds": 10,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "mean": {
+    "risk_july": 0.9390076337643624,
+    "risk_aug": 0.9451212865713172,
+    "worst_bldg_aug": 0.998790322580645,
+    "cost_aug": 1.248526379745012,
+    "week_risk_mean": 0.9342308891397357,
+    "week_share_le_0.1": 0.0,
+    "week_share_le_0.2": 0.0,
+    "risk_train_det": 0.06613311945373294,
+    "train_final_rate": 0.06745216996908272,
+    "train_final_mu": 18.268224586675764
+   },
+   "range": {
+    "risk_july": [
+     0.9161098518264339,
+     0.9663633069324449
+    ],
+    "risk_aug": [
+     0.9201128225718622,
+     0.9712870941530395
+    ],
+    "worst_bldg_aug": [
+     0.9986559139784946,
+     1.0
+    ],
+    "cost_aug": [
+     1.0271755969884149,
+     1.4449721411881429
+    ],
+    "week_risk_mean": [
+     0.9033618181413012,
+     0.9634911136083021
+    ],
+    "week_share_le_0.1": [
+     0.0,
+     0.0
+    ],
+    "week_share_le_0.2": [
+     0.0,
+     0.0
+    ],
+    "risk_train_det": [
+     0.06041303337627708,
+     0.07406894148468553
+    ],
+    "train_final_rate": [
+     0.059116833429834516,
+     0.07339072732210274
+    ],
+    "train_final_mu": [
+     16.932187960121578,
+     19.826694444409412
+    ]
+   },
+   "per_seed": [
+    {
+     "seed": 0,
+     "risk_july": 0.9591635897283012,
+     "risk_aug": 0.9573380706760329,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.2864802022963948,
+     "week_risk_mean": 0.9520106955395733,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.06440428932068115,
+     "train_final_rate": 0.06834302916109129,
+     "train_final_mu": 17.655929647279045
+    },
+    {
+     "seed": 1,
+     "risk_july": 0.9262843402936362,
+     "risk_aug": 0.9398822535294333,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.1203975080762454,
+     "week_risk_mean": 0.9260961160815995,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.0666820149409327,
+     "train_final_rate": 0.07339072732210274,
+     "train_final_mu": 19.826694444409412
+    },
+    {
+     "seed": 2,
+     "risk_july": 0.9341635246079334,
+     "risk_aug": 0.9445788931574883,
+     "worst_bldg_aug": 1.0,
+     "cost_aug": 1.1128632374851282,
+     "week_risk_mean": 0.9329352536576492,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.06041303337627708,
+     "train_final_rate": 0.059116833429834516,
+     "train_final_mu": 16.932187960121578
+    },
+    {
+     "seed": 3,
+     "risk_july": 0.9663633069324449,
+     "risk_aug": 0.9712870941530395,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.0271755969884149,
+     "week_risk_mean": 0.9634911136083021,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.07406894148468553,
+     "train_final_rate": 0.0726431821746127,
+     "train_final_mu": 18.039616143485475
+    },
+    {
+     "seed": 4,
+     "risk_july": 0.920008705466111,
+     "risk_aug": 0.9345224058317229,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.373452509384958,
+     "week_risk_mean": 0.916968458527548,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.06700447542597394,
+     "train_final_rate": 0.07298380014187604,
+     "train_final_mu": 18.330914779052573
+    },
+    {
+     "seed": 5,
+     "risk_july": 0.9640231074889797,
+     "risk_aug": 0.9651731486106989,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.2172462658167587,
+     "week_risk_mean": 0.9599683754708079,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.06350147662439862,
+     "train_final_rate": 0.06384834717902442,
+     "train_final_mu": 18.629789139493372
+    },
+    {
+     "seed": 6,
+     "risk_july": 0.9412123157993417,
+     "risk_aug": 0.9354874399317195,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.3351451736693025,
+     "week_risk_mean": 0.9303815202044758,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.06516890004740826,
+     "train_final_rate": 0.06815998322640746,
+     "train_final_mu": 18.688294194450073
+    },
+    {
+     "seed": 7,
+     "risk_july": 0.9444789589262915,
+     "risk_aug": 0.9551732357724324,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.1710752318215436,
+     "week_risk_mean": 0.9458233840013112,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.06810884044239812,
+     "train_final_rate": 0.06361604987823774,
+     "train_final_mu": 18.79071257094015
+    },
+    {
+     "seed": 8,
+     "risk_july": 0.9161098518264339,
+     "risk_aug": 0.9201128225718622,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.4449721411881429,
+     "week_risk_mean": 0.9033618181413012,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.06402248329143774,
+     "train_final_rate": 0.06099778248881886,
+     "train_final_mu": 16.96753454574357
+    },
+    {
+     "seed": 9,
+     "risk_july": 0.9182686365741519,
+     "risk_aug": 0.927657501478743,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.39645593072323,
+     "week_risk_mean": 0.9112721561647887,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.06795673958313614,
+     "train_final_rate": 0.07142196468882143,
+     "train_final_mu": 18.82057244178238
+    }
+   ]
+  },
+  "lagr_0.2": {
+   "n_seeds": 10,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "mean": {
+    "risk_july": 0.935244742409649,
+    "risk_aug": 0.9393680448306295,
+    "worst_bldg_aug": 0.9989247311827956,
+    "cost_aug": 1.2363871181560488,
+    "week_risk_mean": 0.9293186544822458,
+    "week_share_le_0.1": 0.0,
+    "week_share_le_0.2": 0.0,
+    "risk_train_det": 0.12016281458233691,
+    "train_final_rate": 0.11206477273383134,
+    "train_final_mu": 5.580770579697183
+   },
+   "range": {
+    "risk_july": [
+     0.9218816892572803,
+     0.9449244704978067
+    ],
+    "risk_aug": [
+     0.928907600794873,
+     0.9560278579169647
+    ],
+    "worst_bldg_aug": [
+     0.9986559139784946,
+     1.0
+    ],
+    "cost_aug": [
+     1.0769378018718534,
+     1.3479049685987166
+    ],
+    "week_risk_mean": [
+     0.9173820419568253,
+     0.9425848669845927
+    ],
+    "week_share_le_0.1": [
+     0.0,
+     0.0
+    ],
+    "week_share_le_0.2": [
+     0.0,
+     0.0
+    ],
+    "risk_train_det": [
+     0.10216401547132466,
+     0.13474431444178384
+    ],
+    "train_final_rate": [
+     0.09549371878943899,
+     0.12458768344208881
+    ],
+    "train_final_mu": [
+     4.846427969270222,
+     6.320199114774903
+    ]
+   },
+   "per_seed": [
+    {
+     "seed": 0,
+     "risk_july": 0.9344826924888333,
+     "risk_aug": 0.9291788639921909,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.3282422642470948,
+     "week_risk_mean": 0.9210761103525239,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.11491551354387873,
+     "train_final_rate": 0.10893684954563274,
+     "train_final_mu": 5.085764496447927
+    },
+    {
+     "seed": 1,
+     "risk_july": 0.9431809714402074,
+     "risk_aug": 0.9391519986808584,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.2211774332271186,
+     "week_risk_mean": 0.9309104419971478,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.13474431444178384,
+     "train_final_rate": 0.11658241532465893,
+     "train_final_mu": 5.365166054082742
+    },
+    {
+     "seed": 2,
+     "risk_july": 0.926135343317455,
+     "risk_aug": 0.928907600794873,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.3479049685987166,
+     "week_risk_mean": 0.9173820419568253,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.11760862927971556,
+     "train_final_rate": 0.11343807064731912,
+     "train_final_mu": 5.623399094133878
+    },
+    {
+     "seed": 3,
+     "risk_july": 0.927407128426138,
+     "risk_aug": 0.9450508207897759,
+     "worst_bldg_aug": 1.0,
+     "cost_aug": 1.0769378018718534,
+     "week_risk_mean": 0.9327806263191251,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.11685228660322045,
+     "train_final_rate": 0.10843801420589716,
+     "train_final_mu": 4.846427969270222
+    },
+    {
+     "seed": 4,
+     "risk_july": 0.9333964819152988,
+     "risk_aug": 0.9334004050015328,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.3139932408281887,
+     "week_risk_mean": 0.923054630286453,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.12732732725121507,
+     "train_final_rate": 0.11381285927629618,
+     "train_final_mu": 5.921443120301566
+    },
+    {
+     "seed": 5,
+     "risk_july": 0.9449244704978067,
+     "risk_aug": 0.9393303912294197,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.1879664265291958,
+     "week_risk_mean": 0.9358698235158274,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.10216401547132466,
+     "train_final_rate": 0.09549371878943899,
+     "train_final_mu": 5.014198074747216
+    },
+    {
+     "seed": 6,
+     "risk_july": 0.9413076950060718,
+     "risk_aug": 0.9477302242570791,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.127004652684453,
+     "week_risk_mean": 0.9382105290891839,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.1266991207969553,
+     "train_final_rate": 0.12458768344208881,
+     "train_final_mu": 6.320199114774903
+    },
+    {
+     "seed": 7,
+     "risk_july": 0.9218816892572803,
+     "risk_aug": 0.9368531493814467,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.2794335927484535,
+     "week_risk_mean": 0.9221256538810833,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.12603044150246837,
+     "train_final_rate": 0.10841188014499215,
+     "train_final_mu": 5.8136264080599735
+    },
+    {
+     "seed": 8,
+     "risk_july": 0.9414523260338375,
+     "risk_aug": 0.9380491362621521,
+     "worst_bldg_aug": 0.9986559139784946,
+     "cost_aug": 1.2215534222749678,
+     "week_risk_mean": 0.9291918204396956,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.11947873647586765,
+     "train_final_rate": 0.116282831065564,
+     "train_final_mu": 5.868517391900408
+    },
+    {
+     "seed": 9,
+     "risk_july": 0.9382786257135607,
+     "risk_aug": 0.9560278579169647,
+     "worst_bldg_aug": 1.0,
+     "cost_aug": 1.259657378550447,
+     "week_risk_mean": 0.9425848669845927,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.11580776045693933,
+     "train_final_rate": 0.1146634048964252,
+     "train_final_mu": 5.948964073252998
+    }
+   ]
+  }
+ },
+ "no_month": {
+  "cw_sac": {
+   "n_seeds": 10,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "mean": {
+    "risk_july": 0.2852015956428264,
+    "risk_aug": 0.2797697993940783,
+    "worst_bldg_aug": 0.6754631744980977,
+    "cost_aug": 0.7993734989689876,
+    "week_risk_mean": 0.3240391342117507,
+    "week_share_le_0.1": 0.0,
+    "week_share_le_0.2": 0.07857142857142856,
+    "risk_train_det": 0.026060637557921006
+   },
+   "range": {
+    "risk_july": [
+     0.24155025117448423,
+     0.32637750093415335
+    ],
+    "risk_aug": [
+     0.2458259911583227,
+     0.29952351245744835
+    ],
+    "worst_bldg_aug": [
+     0.543651139991441,
+     0.7917466055655973
+    ],
+    "cost_aug": [
+     0.780572863893785,
+     0.8155640346839488
+    ],
+    "week_risk_mean": [
+     0.26916747792753315,
+     0.36318928897260916
+    ],
+    "week_share_le_0.1": [
+     0.0,
+     0.0
+    ],
+    "week_share_le_0.2": [
+     0.0,
+     0.14285714285714285
+    ],
+    "risk_train_det": [
+     0.02199441350055497,
+     0.030880206988835337
+    ]
+   },
+   "per_seed": [
+    {
+     "seed": 0,
+     "risk_july": 0.3210344637123303,
+     "risk_aug": 0.291381466830082,
+     "worst_bldg_aug": 0.543651139991441,
+     "cost_aug": 0.8098054565770517,
+     "week_risk_mean": 0.34345516308455776,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.11904761904761904,
+     "risk_train_det": 0.030880206988835337
+    },
+    {
+     "seed": 1,
+     "risk_july": 0.2823093482884504,
+     "risk_aug": 0.2955200711969901,
+     "worst_bldg_aug": 0.7917466055655973,
+     "cost_aug": 0.7921677498667055,
+     "week_risk_mean": 0.33441725817880885,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.07142857142857142,
+     "risk_train_det": 0.025749678607625507
+    },
+    {
+     "seed": 2,
+     "risk_july": 0.2969004401122783,
+     "risk_aug": 0.2963190827460239,
+     "worst_bldg_aug": 0.7675831777714005,
+     "cost_aug": 0.7873617085806287,
+     "week_risk_mean": 0.33935158613169636,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.029849014510190307
+    },
+    {
+     "seed": 3,
+     "risk_july": 0.28958978386402895,
+     "risk_aug": 0.27650476706144556,
+     "worst_bldg_aug": 0.7302291046672266,
+     "cost_aug": 0.7948092572922832,
+     "week_risk_mean": 0.32543304993822275,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.022025350097970908
+    },
+    {
+     "seed": 4,
+     "risk_july": 0.24155025117448423,
+     "risk_aug": 0.2458259911583227,
+     "worst_bldg_aug": 0.7046002581360963,
+     "cost_aug": 0.8115392066826803,
+     "week_risk_mean": 0.26916747792753315,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.14285714285714285,
+     "risk_train_det": 0.0269174646371611
+    },
+    {
+     "seed": 5,
+     "risk_july": 0.32637750093415335,
+     "risk_aug": 0.29952351245744835,
+     "worst_bldg_aug": 0.5738078541374475,
+     "cost_aug": 0.809916257510428,
+     "week_risk_mean": 0.36318928897260916,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.14285714285714285,
+     "risk_train_det": 0.02199441350055497
+    },
+    {
+     "seed": 6,
+     "risk_july": 0.25301007044601787,
+     "risk_aug": 0.25379479818462125,
+     "worst_bldg_aug": 0.6879634538341264,
+     "cost_aug": 0.8155640346839488,
+     "week_risk_mean": 0.2878090000671905,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.047619047619047616,
+     "risk_train_det": 0.0275758754452051
+    },
+    {
+     "seed": 7,
+     "risk_july": 0.28752940130616544,
+     "risk_aug": 0.27558716288252944,
+     "worst_bldg_aug": 0.5793010752688171,
+     "cost_aug": 0.780572863893785,
+     "week_risk_mean": 0.32269428521396554,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.047619047619047616,
+     "risk_train_det": 0.027585996611647776
+    },
+    {
+     "seed": 8,
+     "risk_july": 0.2959307301095911,
+     "risk_aug": 0.2881098929006296,
+     "worst_bldg_aug": 0.6720430107526881,
+     "cost_aug": 0.7915520740238553,
+     "week_risk_mean": 0.33940336547042016,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.14285714285714285,
+     "risk_train_det": 0.025919814382309336
+    },
+    {
+     "seed": 9,
+     "risk_july": 0.2577839664807639,
+     "risk_aug": 0.2751312485226902,
+     "worst_bldg_aug": 0.7037060648561348,
+     "cost_aug": 0.8004463805785093,
+     "week_risk_mean": 0.31547086713250294,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.07142857142857142,
+     "risk_train_det": 0.022108560797709738
+    }
+   ]
+  },
+  "lagr_0.1": {
+   "n_seeds": 10,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "mean": {
+    "risk_july": 0.3858445616233796,
+    "risk_aug": 0.37957662263617153,
+    "worst_bldg_aug": 0.7067089502857027,
+    "cost_aug": 0.7158529016248895,
+    "week_risk_mean": 0.40593140290723423,
+    "week_share_le_0.1": 0.0,
+    "week_share_le_0.2": 0.0,
+    "risk_train_det": 0.06650923184880733,
+    "train_final_rate": 0.06681030848668741,
+    "train_final_mu": 19.080270136930046
+   },
+   "range": {
+    "risk_july": [
+     0.35936087484077,
+     0.41851328049387965
+    ],
+    "risk_aug": [
+     0.3444047118909336,
+     0.41151832224100504
+    ],
+    "worst_bldg_aug": [
+     0.6031043476374872,
+     0.84103000585405
+    ],
+    "cost_aug": [
+     0.6894240836043969,
+     0.7406226717031111
+    ],
+    "week_risk_mean": [
+     0.3719929271774332,
+     0.44232518221386047
+    ],
+    "week_share_le_0.1": [
+     0.0,
+     0.0
+    ],
+    "week_share_le_0.2": [
+     0.0,
+     0.0
+    ],
+    "risk_train_det": [
+     0.05729679118642135,
+     0.07511577271640034
+    ],
+    "train_final_rate": [
+     0.05552515969588079,
+     0.0729089568492384
+    ],
+    "train_final_mu": [
+     17.43363795159483,
+     19.85993099909947
+    ]
+   },
+   "per_seed": [
+    {
+     "seed": 0,
+     "risk_july": 0.37410369564166907,
+     "risk_aug": 0.3889479182445121,
+     "worst_bldg_aug": 0.84103000585405,
+     "cost_aug": 0.7061059025671644,
+     "week_risk_mean": 0.4048770984965659,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.07511577271640034,
+     "train_final_rate": 0.07266143538284058,
+     "train_final_mu": 18.72441513873795
+    },
+    {
+     "seed": 1,
+     "risk_july": 0.39904856486225976,
+     "risk_aug": 0.3643640191259618,
+     "worst_bldg_aug": 0.7863095992337761,
+     "cost_aug": 0.717900037721208,
+     "week_risk_mean": 0.3997990638184498,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.07293560248928568,
+     "train_final_rate": 0.07205069187179305,
+     "train_final_mu": 19.85993099909947
+    },
+    {
+     "seed": 2,
+     "risk_july": 0.41851328049387965,
+     "risk_aug": 0.41151832224100504,
+     "worst_bldg_aug": 0.7097621427203297,
+     "cost_aug": 0.7123597147557159,
+     "week_risk_mean": 0.44232518221386047,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.06885824323221684,
+     "train_final_rate": 0.06646692738231721,
+     "train_final_mu": 19.772412426471213
+    },
+    {
+     "seed": 3,
+     "risk_july": 0.35936087484077,
+     "risk_aug": 0.3738410318146444,
+     "worst_bldg_aug": 0.6542137426001446,
+     "cost_aug": 0.7097174472426293,
+     "week_risk_mean": 0.3911297513526781,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.06466563642151708,
+     "train_final_rate": 0.06123375669139508,
+     "train_final_mu": 17.89441740087923
+    },
+    {
+     "seed": 4,
+     "risk_july": 0.3618050110179391,
+     "risk_aug": 0.3444047118909336,
+     "worst_bldg_aug": 0.6400612010710186,
+     "cost_aug": 0.7406226717031111,
+     "week_risk_mean": 0.3719929271774332,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.06283931508328298,
+     "train_final_rate": 0.06546808000243504,
+     "train_final_mu": 19.762765653635036
+    },
+    {
+     "seed": 5,
+     "risk_july": 0.38696079596444993,
+     "risk_aug": 0.362560476383368,
+     "worst_bldg_aug": 0.6560335184155196,
+     "cost_aug": 0.7058924213401025,
+     "week_risk_mean": 0.39809387167401544,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.06792851609691863,
+     "train_final_rate": 0.06714374433815605,
+     "train_final_mu": 19.474713388967313
+    },
+    {
+     "seed": 6,
+     "risk_july": 0.4012355419037575,
+     "risk_aug": 0.39056345192259534,
+     "worst_bldg_aug": 0.6880972357805735,
+     "cost_aug": 0.7199766989766876,
+     "week_risk_mean": 0.4185244099092226,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.06437364991825552,
+     "train_final_rate": 0.0657605137364791,
+     "train_final_mu": 19.176225463077845
+    },
+    {
+     "seed": 7,
+     "risk_july": 0.37807875555488984,
+     "risk_aug": 0.38786792745973253,
+     "worst_bldg_aug": 0.7223929576662328,
+     "cost_aug": 0.721910947669102,
+     "week_risk_mean": 0.4136085693196023,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.06662759791191446,
+     "train_final_rate": 0.06888381891633875,
+     "train_final_mu": 19.68567407210542
+    },
+    {
+     "seed": 8,
+     "risk_july": 0.4042138208656843,
+     "risk_aug": 0.39710811546405167,
+     "worst_bldg_aug": 0.7660847518778947,
+     "cost_aug": 0.6894240836043969,
+     "week_risk_mean": 0.42085931142210775,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.05729679118642135,
+     "train_final_rate": 0.05552515969588079,
+     "train_final_mu": 17.43363795159483
+    },
+    {
+     "seed": 9,
+     "risk_july": 0.3751252750884968,
+     "risk_aug": 0.3745902518149114,
+     "worst_bldg_aug": 0.6031043476374872,
+     "cost_aug": 0.7346190906687762,
+     "week_risk_mean": 0.3981038436884073,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.06445119343186041,
+     "train_final_rate": 0.0729089568492384,
+     "train_final_mu": 19.018508874732202
+    }
+   ]
+  },
+  "lagr_0.2": {
+   "n_seeds": 10,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "mean": {
+    "risk_july": 0.4377234367466515,
+    "risk_aug": 0.4413177448123295,
+    "worst_bldg_aug": 0.7112216546610802,
+    "cost_aug": 0.6820074845437775,
+    "week_risk_mean": 0.4659503767071012,
+    "week_share_le_0.1": 0.0,
+    "week_share_le_0.2": 0.0,
+    "risk_train_det": 0.1216851003153542,
+    "train_final_rate": 0.11164240456667025,
+    "train_final_mu": 5.5687097078250885
+   },
+   "range": {
+    "risk_july": [
+     0.4104430157869844,
+     0.46641719541706356
+    ],
+    "risk_aug": [
+     0.3936796483341654,
+     0.4793898660818621
+    ],
+    "worst_bldg_aug": [
+     0.6247469613456331,
+     0.8482264636372991
+    ],
+    "cost_aug": [
+     0.6705552586655448,
+     0.697662168765578
+    ],
+    "week_risk_mean": [
+     0.4207203822727797,
+     0.5108585964169005
+    ],
+    "week_share_le_0.1": [
+     0.0,
+     0.0
+    ],
+    "week_share_le_0.2": [
+     0.0,
+     0.0
+    ],
+    "risk_train_det": [
+     0.11325009949145093,
+     0.1471664049968667
+    ],
+    "train_final_rate": [
+     0.10039427280776123,
+     0.1309852616004586
+    ],
+    "train_final_mu": [
+     4.501604402333859,
+     6.563411539615402
+    ]
+   },
+   "per_seed": [
+    {
+     "seed": 0,
+     "risk_july": 0.4210502827292224,
+     "risk_aug": 0.43646134432021205,
+     "worst_bldg_aug": 0.7263591740048435,
+     "cost_aug": 0.6745626951934445,
+     "week_risk_mean": 0.4654798512118961,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.11481651415849323,
+     "train_final_rate": 0.10039427280776123,
+     "train_final_mu": 5.008380917317052
+    },
+    {
+     "seed": 1,
+     "risk_july": 0.4199265509570265,
+     "risk_aug": 0.4203898552771376,
+     "worst_bldg_aug": 0.6303763440860214,
+     "cost_aug": 0.6874098563939942,
+     "week_risk_mean": 0.4428123811598975,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.11776884405496939,
+     "train_final_rate": 0.10296243637577474,
+     "train_final_mu": 6.206845541136695
+    },
+    {
+     "seed": 2,
+     "risk_july": 0.42251268201987974,
+     "risk_aug": 0.4272792882250343,
+     "worst_bldg_aug": 0.6913277232351567,
+     "cost_aug": 0.6705552586655448,
+     "week_risk_mean": 0.45682030842039123,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.11727528287602827,
+     "train_final_rate": 0.12077119716512312,
+     "train_final_mu": 6.563411539615402
+    },
+    {
+     "seed": 3,
+     "risk_july": 0.45894030230880645,
+     "risk_aug": 0.4609118690571036,
+     "worst_bldg_aug": 0.6988950277337872,
+     "cost_aug": 0.6809657995914676,
+     "week_risk_mean": 0.48859380524981466,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.1351793401632966,
+     "train_final_rate": 0.11925463808611922,
+     "train_final_mu": 5.1461637434866825
+    },
+    {
+     "seed": 4,
+     "risk_july": 0.46641719541706356,
+     "risk_aug": 0.46824781163114154,
+     "worst_bldg_aug": 0.8482264636372991,
+     "cost_aug": 0.6911171828867642,
+     "week_risk_mean": 0.49614826641555193,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.12188492729258646,
+     "train_final_rate": 0.10923178729192255,
+     "train_final_mu": 5.982790382436919
+    },
+    {
+     "seed": 5,
+     "risk_july": 0.4104430157869844,
+     "risk_aug": 0.3936796483341654,
+     "worst_bldg_aug": 0.6247469613456331,
+     "cost_aug": 0.697662168765578,
+     "week_risk_mean": 0.4207203822727797,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.12145370958192334,
+     "train_final_rate": 0.10431960723712927,
+     "train_final_mu": 4.573990437187843
+    },
+    {
+     "seed": 6,
+     "risk_july": 0.4636435049207249,
+     "risk_aug": 0.4793898660818621,
+     "worst_bldg_aug": 0.6991476950205602,
+     "cost_aug": 0.670812527110438,
+     "week_risk_mean": 0.5108585964169005,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.11325009949145093,
+     "train_final_rate": 0.10304411963648204,
+     "train_final_mu": 4.501604402333859
+    },
+    {
+     "seed": 7,
+     "risk_july": 0.441987526746305,
+     "risk_aug": 0.4276034206707158,
+     "worst_bldg_aug": 0.7126556241206653,
+     "cost_aug": 0.6923174815695516,
+     "week_risk_mean": 0.4515447521190321,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.11388731378532327,
+     "train_final_rate": 0.11199308664231715,
+     "train_final_mu": 6.1713693298362475
+    },
+    {
+     "seed": 8,
+     "risk_july": 0.41510692766227414,
+     "risk_aug": 0.4493889400209771,
+     "worst_bldg_aug": 0.833976157082749,
+     "cost_aug": 0.6826215687427055,
+     "week_risk_mean": 0.4518985168684886,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.11416856675260398,
+     "train_final_rate": 0.11346763882361457,
+     "train_final_mu": 5.641970927455322
+    },
+    {
+     "seed": 9,
+     "risk_july": 0.4572063789182269,
+     "risk_aug": 0.449825404504946,
+     "worst_bldg_aug": 0.6465053763440862,
+     "cost_aug": 0.6720503065182872,
+     "week_risk_mean": 0.47462690693626025,
+     "week_share_le_0.1": 0.0,
+     "week_share_le_0.2": 0.0,
+     "risk_train_det": 0.1471664049968667,
+     "train_final_rate": 0.1309852616004586,
+     "train_final_mu": 5.890569857444856
+    }
+   ]
+  }
+ },
+ "obs_check": {
+  "cw_sac": {
+   "month_absent_all": true,
+   "obs_dim": [
+    34
+   ],
+   "n_active_observations": [
+    34
+   ],
+   "git_commits": [
+    "b584aad03ae6801b3a0ae03c2f2366434b6e1214"
+   ]
+  },
+  "lagr_0.1": {
+   "month_absent_all": true,
+   "obs_dim": [
+    34
+   ],
+   "n_active_observations": [
+    34
+   ],
+   "git_commits": [
+    "b584aad03ae6801b3a0ae03c2f2366434b6e1214"
+   ]
+  },
+  "lagr_0.2": {
+   "month_absent_all": true,
+   "obs_dim": [
+    34
+   ],
+   "n_active_observations": [
+    34
+   ],
+   "git_commits": [
+    "b584aad03ae6801b3a0ae03c2f2366434b6e1214"
+   ]
+  }
+ }
+}

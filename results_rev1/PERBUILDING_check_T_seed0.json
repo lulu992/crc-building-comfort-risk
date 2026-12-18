@@ -1,0 +1,260 @@
+{
+ "setting": "T",
+ "seed": 0,
+ "b0": "resstock-amy2018-2021-release-1-112223",
+ "n_buildings": 20,
+ "anchor_gain": 0.9,
+ "anchor_gain_est": 0.9,
+ "model": {
+  "path": "rev1/models/T_seed0_grid.pkl",
+  "mtime": "Wed Nov 18 13:47:18 2026",
+  "meta": {
+   "setting": "T",
+   "seed": 0,
+   "kind": "grid",
+   "train_episodes": 25,
+   "train_period": [
+    3624,
+    4344
+   ],
+   "reward": "SolarPenaltyReward",
+   "train_seconds": 11228.59238409996,
+   "git_commit": "c03f853764b46150931c7012153274ae0235d89f"
+  }
+ },
+ "git_commit": "406b30665b87ed992300c927530c741c84557330",
+ "configs": {
+  "A": {
+   "lambda": {
+    "resstock-amy2018-2021-release-1-112223": 0.5,
+    "resstock-amy2018-2021-release-1-133435": 0.5,
+    "resstock-amy2018-2021-release-1-166568": 0.5,
+    "resstock-amy2018-2021-release-1-216680": 0.5,
+    "resstock-amy2018-2021-release-1-224341": 0.5,
+    "resstock-amy2018-2021-release-1-237652": 0.5,
+    "resstock-amy2018-2021-release-1-243797": 0.5,
+    "resstock-amy2018-2021-release-1-280890": 0.5,
+    "resstock-amy2018-2021-release-1-290742": 0.5,
+    "resstock-amy2018-2021-release-1-294190": 0.5,
+    "resstock-amy2018-2021-release-1-297989": 0.5,
+    "resstock-amy2018-2021-release-1-346066": 0.5,
+    "resstock-amy2018-2021-release-1-400973": 0.5,
+    "resstock-amy2018-2021-release-1-412815": 0.5,
+    "resstock-amy2018-2021-release-1-449318": 0.5,
+    "resstock-amy2018-2021-release-1-486996": 0.5,
+    "resstock-amy2018-2021-release-1-512927": 0.5,
+    "resstock-amy2018-2021-release-1-85296": 0.5,
+    "resstock-amy2018-2021-release-1-94184": 0.5,
+    "resstock-amy2018-2021-release-1-97045": 0.5
+   },
+   "anchor": "ideal",
+   "seconds": 246.13344168663025
+  },
+  "B": {
+   "lambda": {
+    "resstock-amy2018-2021-release-1-112223": 0.5,
+    "resstock-amy2018-2021-release-1-133435": 0.0,
+    "resstock-amy2018-2021-release-1-166568": 0.0,
+    "resstock-amy2018-2021-release-1-216680": 0.0,
+    "resstock-amy2018-2021-release-1-224341": 0.0,
+    "resstock-amy2018-2021-release-1-237652": 0.0,
+    "resstock-amy2018-2021-release-1-243797": 0.0,
+    "resstock-amy2018-2021-release-1-280890": 0.0,
+    "resstock-amy2018-2021-release-1-290742": 0.0,
+    "resstock-amy2018-2021-release-1-294190": 0.0,
+    "resstock-amy2018-2021-release-1-297989": 0.0,
+    "resstock-amy2018-2021-release-1-346066": 0.0,
+    "resstock-amy2018-2021-release-1-400973": 0.0,
+    "resstock-amy2018-2021-release-1-412815": 0.0,
+    "resstock-amy2018-2021-release-1-449318": 0.0,
+    "resstock-amy2018-2021-release-1-486996": 0.0,
+    "resstock-amy2018-2021-release-1-512927": 0.0,
+    "resstock-amy2018-2021-release-1-85296": 0.0,
+    "resstock-amy2018-2021-release-1-94184": 0.0,
+    "resstock-amy2018-2021-release-1-97045": 0.0
+   },
+   "anchor": "ideal",
+   "seconds": 168.36017894744873
+  },
+  "C": {
+   "lambda": {
+    "resstock-amy2018-2021-release-1-112223": 1.0,
+    "resstock-amy2018-2021-release-1-133435": 0.0,
+    "resstock-amy2018-2021-release-1-166568": 0.0,
+    "resstock-amy2018-2021-release-1-216680": 0.0,
+    "resstock-amy2018-2021-release-1-224341": 0.0,
+    "resstock-amy2018-2021-release-1-237652": 0.0,
+    "resstock-amy2018-2021-release-1-243797": 0.0,
+    "resstock-amy2018-2021-release-1-280890": 0.0,
+    "resstock-amy2018-2021-release-1-290742": 0.0,
+    "resstock-amy2018-2021-release-1-294190": 0.0,
+    "resstock-amy2018-2021-release-1-297989": 0.0,
+    "resstock-amy2018-2021-release-1-346066": 0.0,
+    "resstock-amy2018-2021-release-1-400973": 0.0,
+    "resstock-amy2018-2021-release-1-412815": 0.0,
+    "resstock-amy2018-2021-release-1-449318": 0.0,
+    "resstock-amy2018-2021-release-1-486996": 0.0,
+    "resstock-amy2018-2021-release-1-512927": 0.0,
+    "resstock-amy2018-2021-release-1-85296": 0.0,
+    "resstock-amy2018-2021-release-1-94184": 0.0,
+    "resstock-amy2018-2021-release-1-97045": 0.0
+   },
+   "anchor": "ideal",
+   "seconds": 136.23544311523438
+  },
+  "D": {
+   "lambda": {
+    "resstock-amy2018-2021-release-1-112223": 0.0,
+    "resstock-amy2018-2021-release-1-133435": 1.0,
+    "resstock-amy2018-2021-release-1-166568": 1.0,
+    "resstock-amy2018-2021-release-1-216680": 1.0,
+    "resstock-amy2018-2021-release-1-224341": 1.0,
+    "resstock-amy2018-2021-release-1-237652": 1.0,
+    "resstock-amy2018-2021-release-1-243797": 1.0,
+    "resstock-amy2018-2021-release-1-280890": 1.0,
+    "resstock-amy2018-2021-release-1-290742": 1.0,
+    "resstock-amy2018-2021-release-1-294190": 1.0,
+    "resstock-amy2018-2021-release-1-297989": 1.0,
+    "resstock-amy2018-2021-release-1-346066": 1.0,
+    "resstock-amy2018-2021-release-1-400973": 1.0,
+    "resstock-amy2018-2021-release-1-412815": 1.0,
+    "resstock-amy2018-2021-release-1-449318": 1.0,
+    "resstock-amy2018-2021-release-1-486996": 1.0,
+    "resstock-amy2018-2021-release-1-512927": 1.0,
+    "resstock-amy2018-2021-release-1-85296": 1.0,
+    "resstock-amy2018-2021-release-1-94184": 1.0,
+    "resstock-amy2018-2021-release-1-97045": 1.0
+   },
+   "anchor": "ideal",
+   "seconds": 135.35064244270325
+  },
+  "E": {
+   "lambda": {
+    "resstock-amy2018-2021-release-1-112223": 0.5,
+    "resstock-amy2018-2021-release-1-133435": 0.0,
+    "resstock-amy2018-2021-release-1-166568": 0.0,
+    "resstock-amy2018-2021-release-1-216680": 0.0,
+    "resstock-amy2018-2021-release-1-224341": 0.0,
+    "resstock-amy2018-2021-release-1-237652": 0.0,
+    "resstock-amy2018-2021-release-1-243797": 0.0,
+    "resstock-amy2018-2021-release-1-280890": 0.0,
+    "resstock-amy2018-2021-release-1-290742": 0.0,
+    "resstock-amy2018-2021-release-1-294190": 0.0,
+    "resstock-amy2018-2021-release-1-297989": 0.0,
+    "resstock-amy2018-2021-release-1-346066": 0.0,
+    "resstock-amy2018-2021-release-1-400973": 0.0,
+    "resstock-amy2018-2021-release-1-412815": 0.0,
+    "resstock-amy2018-2021-release-1-449318": 0.0,
+    "resstock-amy2018-2021-release-1-486996": 0.0,
+    "resstock-amy2018-2021-release-1-512927": 0.0,
+    "resstock-amy2018-2021-release-1-85296": 0.0,
+    "resstock-amy2018-2021-release-1-94184": 0.0,
+    "resstock-amy2018-2021-release-1-97045": 0.0
+   },
+   "anchor": "est",
+   "seconds": 136.52398228645325
+  }
+ },
+ "checks": {
+  "A_all_vs_cf_lam5": {
+   "equal": false,
+   "first_difference": {
+    "building": "resstock-amy2018-2021-release-1-112223",
+    "field": "cost",
+    "n_days_differ": 58,
+    "first_day": 0
+   },
+   "n_buildings": 20
+  },
+  "B_b0_vs_A_b0": {
+   "equal": true,
+   "first_difference": null,
+   "n_buildings": 1,
+   "max_abs_hourly_diff": {
+    "T": 0.0,
+    "net": 0.0
+   }
+  },
+  "B_b0_vs_cf_lam5_b0": {
+   "equal": false,
+   "first_difference": {
+    "building": "resstock-amy2018-2021-release-1-112223",
+    "field": "cost",
+    "n_days_differ": 58,
+    "first_day": 0
+   },
+   "n_buildings": 1
+  },
+  "B_others_vs_cf_lam0_others": {
+   "equal": false,
+   "first_difference": {
+    "building": "resstock-amy2018-2021-release-1-133435",
+    "field": "cost",
+    "n_days_differ": 60,
+    "first_day": 0
+   },
+   "n_buildings": 19
+  },
+  "C_others_vs_B_others (b0 at 1.0 vs 0.5)": {
+   "equal": true,
+   "first_difference": null,
+   "n_buildings": 19,
+   "max_abs_hourly_diff": {
+    "T": 0.0,
+    "net": 0.0
+   }
+  },
+  "C_b0_vs_cf_lam10_b0": {
+   "equal": true,
+   "first_difference": null,
+   "n_buildings": 1
+  },
+  "D_b0_vs_cf_lam0_b0": {
+   "equal": false,
+   "first_difference": {
+    "building": "resstock-amy2018-2021-release-1-112223",
+    "field": "cost",
+    "n_days_differ": 60,
+    "first_day": 0
+   },
+   "n_buildings": 1
+  },
+  "D_others_vs_cf_lam10_others": {
+   "equal": true,
+   "first_difference": null,
+   "n_buildings": 19
+  },
+  "E_b0_vs_cf_est_lam5_b0": {
+   "equal": false,
+   "first_difference": {
+    "building": "resstock-amy2018-2021-release-1-112223",
+    "field": "cost",
+    "n_days_differ": 61,
+    "first_day": 0
+   },
+   "n_buildings": 1
+  },
+  "E_others_vs_cf_est_lam0_others": {
+   "equal": false,
+   "first_difference": {
+    "building": "resstock-amy2018-2021-release-1-133435",
+    "field": "cost",
+    "n_days_differ": 60,
+    "first_day": 0
+   },
+   "n_buildings": 19
+  },
+  "contrast_B_all_vs_A_all (expected to differ)": {
+   "equal": false,
+   "first_difference": {
+    "building": "resstock-amy2018-2021-release-1-133435",
+    "field": "viol_occ",
+    "n_days_differ": 29,
+    "first_day": 0
+   },
+   "n_buildings": 20
+  }
+ },
+ "independent": false,
+ "wall_seconds": 822.6060526371002
+}

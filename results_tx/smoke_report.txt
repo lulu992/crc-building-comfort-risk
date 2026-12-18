@@ -1,0 +1,34 @@
+buildings 20 train [3624, 3912] eval {'E': [4344, 4632]} git 7e1ec1cb658ee6cda96c816e86b57d91fb14ce61
+env_facts_train months [(6, 6)] n_steps [288] bands [2.0]
+  action spaces (low/high) distinct: [(('dhw_storage', 'electrical_storage', 'cooling_or_heating_device'), (-0.8901539444923401, -1.0, -1.0), (0.8901539444923401, 1.0, 0.0)), (('dhw_storage', 'electrical_storage', 'cooling_or_heating_device'), (-0.8702377080917358, -1.0, -1.0), (0.8702377080917358, 1.0, 0.0)), (('dhw_storage', 'electrical_storage', 'cooling_or_heating_device'), (-0.6651478409767151, -1.0, -1.0), (0.6651478409767151, 1.0, 0.0)), (('dhw_storage', 'electrical_storage', 'cooling_or_heating_device'), (-0.6328078508377075, -1.0, -1.0), (0.6328078508377075, 1.0, 0.0)), (('dhw_storage', 'electrical_storage', 'cooling_or_heating_device'), (-0.5851327180862427, -1.0, -1.0), (0.5851327180862427, 1.0, 0.0)), (('dhw_storage', 'electrical_storage', 'cooling_or_heating_device'), (-0.5199778079986572, -1.0, -1.0), (0.5199778079986572, 1.0, 0.0)), (('electrical_storage', 'cooling_or_heating_device'), (-1.0, -1.0), (1.0, 0.0))]
+  cooling nominal kW min/median/max 1.77/2.95/5.88; battery kWh [5.0, 5.4, 6.6, 8.0, 8.0, 9.7, 9.7, 10.0, 10.0, 10.0, 10.5, 10.5, 10.5, 10.8, 13.5, 13.5, 13.5, 14.0, 16.2, 16.5]
+env_facts_eval months [(6, 7)] n_steps [312] bands [2.0]
+  action spaces (low/high) distinct: [(('dhw_storage', 'electrical_storage', 'cooling_or_heating_device'), (-0.8901539444923401, -1.0, -1.0), (0.8901539444923401, 1.0, 0.0)), (('dhw_storage', 'electrical_storage', 'cooling_or_heating_device'), (-0.8702377080917358, -1.0, -1.0), (0.8702377080917358, 1.0, 0.0)), (('dhw_storage', 'electrical_storage', 'cooling_or_heating_device'), (-0.6651478409767151, -1.0, -1.0), (0.6651478409767151, 1.0, 0.0)), (('dhw_storage', 'electrical_storage', 'cooling_or_heating_device'), (-0.6328078508377075, -1.0, -1.0), (0.6328078508377075, 1.0, 0.0)), (('dhw_storage', 'electrical_storage', 'cooling_or_heating_device'), (-0.5851327180862427, -1.0, -1.0), (0.5851327180862427, 1.0, 0.0)), (('dhw_storage', 'electrical_storage', 'cooling_or_heating_device'), (-0.5199778079986572, -1.0, -1.0), (0.5199778079986572, 1.0, 0.0)), (('electrical_storage', 'cooling_or_heating_device'), (-1.0, -1.0), (1.0, 0.0))]
+  cooling nominal kW min/median/max 1.77/2.95/5.88; battery kWh [5.0, 5.4, 6.6, 8.0, 8.0, 9.7, 9.7, 10.0, 10.0, 10.0, 10.5, 10.5, 10.5, 10.8, 13.5, 13.5, 13.5, 14.0, 16.2, 16.5]
+equipment identical in training and evaluation env: True
+anchor gain 0.9 train violation by gain {'0.8': 0.22251628664495113, '0.9': 0.02789087947882736, '1.0': 0.04539902280130293, '1.1': 0.07980456026058631, '1.2': 0.21315146579804561}
+reference (no-control) risk 0.0
+per-controller pooled risk / cost ratio over the smoke evaluation period:
+  lam0                     risk 0.984 cost 0.534 disc_kpi 0.934 sec 37.9
+  lam1                     risk 0.978 cost 0.571 disc_kpi 0.927 sec 37.9
+  lam2                     risk 0.970 cost 0.609 disc_kpi 0.919 sec 37.9
+  lam3                     risk 0.958 cost 0.648 disc_kpi 0.906 sec 37.9
+  lam4                     risk 0.930 cost 0.687 disc_kpi 0.880 sec 37.9
+  lam5                     risk 0.885 cost 0.727 disc_kpi 0.834 sec 38.1
+  lam6                     risk 0.806 cost 0.769 disc_kpi 0.759 sec 38.2
+  lam7                     risk 0.653 cost 0.812 disc_kpi 0.616 sec 38.0
+  lam8                     risk 0.405 cost 0.855 disc_kpi 0.378 sec 38.2
+  lam9                     risk 0.151 cost 0.899 disc_kpi 0.143 sec 38.0
+  lam10                    risk 0.016 cost 0.941 disc_kpi 0.014 sec 32.5
+  anchor_g0.8              risk 0.176 cost 0.888 disc_kpi 0.168 sec 32.6
+  anchor_g1.0              risk 0.031 cost 0.996 disc_kpi 0.028 sec 32.6
+  anchor_g1.1              risk 0.083 cost 1.052 disc_kpi 0.073 sec 32.4
+  anchor_g1.2              risk 0.253 cost 1.109 disc_kpi 0.227 sec 32.8
+  basic_rbc                risk 0.978 cost 2.135 disc_kpi 0.929 sec 32.1
+  comfort_weighted_sac     risk 0.950 cost 1.192 disc_kpi 0.883 sec 38.1
+  shielded_sac             risk 0.850 cost 0.741 disc_kpi 0.806 sec 38.4
+anchor per-building risk: {'112223': 0.0, '133435': 0.0, '166568': 0.0, '216680': 0.015, '224341': 0.06, '237652': 0.0, '243797': 0.0, '280890': 0.0, '290742': 0.0, '294190': 0.056, '297989': 0.0, '346066': 0.0, '400973': 0.031, '412815': 0.0, '449318': 0.0, '486996': 0.0, '512927': 0.004, '-85296': 0.004, '-94184': 0.116, '-97045': 0.0}
+timing: rollout 125.7 ms/step, training 908.7 ms/step (upper bound per update step)
+extrapolated main run per seed: training 9.1 h + rollouts 1.1 h = 10.1 h
+lagrangian: 854.3 ms/step training; extrapolated per seed (2 thresholds) 8.7 h; history {'0.1': [{'violation_rate': [0.498220640569395, 0.543046357615894, 0.5614035087719298, 0.5959595959595959, 0.8591549295774648, 0.43037974683544306, 0.7020408163265306, 0.5019305019305019, 0.4755244755244755, 0.5667870036101083, 0.603112840466926, 0.6232394366197183, 0.8140350877192982, 0.7642857142857142, 0.4517374517374517, 0.4817073170731707, 0.548936170212766, 0.5635593220338984, 0.6, 0.6140350877192983], 'mu': [3.98220640569395, 4.430463576158941, 4.614035087719298, 4.959595959595959, 7.591549295774648, 3.3037974683544302, 6.020408163265306, 4.019305019305019, 3.7552447552447554, 4.667870036101083, 5.031128404669261, 5.232394366197183, 7.140350877192983, 6.642857142857142, 3.5173745173745177, 3.8170731707317076, 4.48936170212766, 4.635593220338984, 5.0, 5.140350877192983]}]}
+do-nothing ablation risk/cost by lambda: [(0.987, 0.496), (0.982, 0.536), (0.975, 0.578), (0.965, 0.62), (0.939, 0.664), (0.9, 0.708), (0.827, 0.753), (0.674, 0.799), (0.429, 0.845), (0.155, 0.893), (0.016, 0.941)]

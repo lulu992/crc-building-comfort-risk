@@ -1,0 +1,1053 @@
+{
+ "generated_by": "experiments/dump_config.py",
+ "citylearn_version": "2.5.0",
+ "code_constants": {
+  "experiments/rolling_eval.py": {
+   "GRID_REWARD": "citylearn.reward_function.SolarPenaltyReward",
+   "COMFORT_WEIGHTED_REWARD": "citylearn.reward_function.SolarPenaltyAndComfortReward",
+   "P1": "citylearn_challenge_2023_phase_1",
+   "P2": "citylearn_challenge_2023_phase_2_online_evaluation_1",
+   "P3": "citylearn_challenge_2023_phase_3_1",
+   "SETTINGS": {
+    "M": {
+     "train": [
+      "citylearn_challenge_2023_phase_3_1",
+      0,
+      720
+     ],
+     "eval": {
+      "E": [
+       "citylearn_challenge_2023_phase_3_1",
+       720,
+       2208
+      ]
+     }
+    },
+    "X": {
+     "train": [
+      "citylearn_challenge_2023_phase_2_online_evaluation_1",
+      0,
+      720
+     ],
+     "eval": {
+      "E": [
+       "citylearn_challenge_2023_phase_2_online_evaluation_1",
+       720,
+       2208
+      ],
+      "R1": [
+       "citylearn_challenge_2023_phase_1",
+       null,
+       null
+      ]
+     }
+    }
+   },
+   "ANCHOR_GAINS": [
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2
+   ],
+   "_not_literal": [
+    "CACHE"
+   ]
+  },
+  "experiments/rolling_eval_tx.py": {
+   "TX": "tx_travis_county_neighborhood",
+   "HVAC": "cooling_or_heating_device",
+   "JUNE": [
+    3624,
+    4344
+   ],
+   "JULAUG": [
+    4344,
+    5832
+   ],
+   "ANCHOR_GAINS": [
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2
+   ],
+   "LEAD_IN": 24,
+   "_not_literal": [
+    "CACHE",
+    "BUILDINGS_FILE"
+   ]
+  },
+  "experiments/analyze_rolling.py": {
+   "ALPHAS": [
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3
+   ],
+   "SAV_ALPHAS": [
+    0.05,
+    0.1,
+    0.2
+   ],
+   "ALPHA_DEPLOY": 0.2,
+   "WINDOWS": [
+    7,
+    14,
+    28
+   ],
+   "HORIZON": 7,
+   "BASELINES": {
+    "Grid-only SAC": "lam0",
+    "Comfort-weighted SAC": "comfort_weighted_sac",
+    "Shielded SAC": "shielded_sac",
+    "Demand-follow anchor": null,
+    "BasicRBC": "basic_rbc"
+   },
+   "LAGR_THRESHOLDS": [
+    "0.1",
+    "0.2"
+   ]
+  },
+  "experiments/rev1_common.py": {
+   "LAGR_REWARD": "lagrangian_reward.LagrangianComfortReward",
+   "COST_REWARD": "rev1_tools.PriceCostReward",
+   "LAGR_TAUS": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "ANCHOR_GAINS": [
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2
+   ],
+   "_not_literal": [
+    "HERE",
+    "GRID_REWARD",
+    "KINDS"
+   ]
+  },
+  "experiments/rev1_offline.py": {
+   "W": 14,
+   "ALPHAS": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3
+   ],
+   "DELTA": 0.1,
+   "N_BOOT": 2000,
+   "EPS": 1e-12,
+   "_not_literal": [
+    "H"
+   ]
+  },
+  "experiments/rev1_chained.py": {
+   "ALPHAS": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3
+   ]
+  },
+  "experiments/rev1_chained_split.py": {
+   "SCALES": {
+    "ideal": null,
+    "est": 1.0,
+    "est085": 0.85,
+    "est115": 1.15
+   },
+   "MS": [
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.5
+   ],
+   "N_BLEND": 11,
+   "HALF": 7,
+   "EPS": 1e-12
+  },
+  "experiments/rev1_perbuilding_analyze.py": {
+   "EPS": 1e-12,
+   "MS": [
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.5
+   ],
+   "N_BLEND": 11,
+   "HALF": 7,
+   "ALPHAS": [
+    0.1,
+    0.2,
+    0.3
+   ],
+   "VARIANTS": [
+    "district",
+    "district_split",
+    "pb",
+    "pb_split"
+   ],
+   "N_CAL": {
+    "district": "B*14",
+    "district_split": "B*7",
+    "pb": 14,
+    "pb_split": 7
+   },
+   "DIST_KEYS": [
+    "cert_rate",
+    "risk_all",
+    "cost_all",
+    "dist_hit_all",
+    "R_bound_est",
+    "worst_week_mean",
+    "worst_exceed_all"
+   ],
+   "BLD_KEYS": [
+    "bcert_rate",
+    "bhit_all",
+    "bhit_cert",
+    "bR_bound_mean",
+    "bR_bound_max",
+    "worst_bldg_longrun"
+   ],
+   "PAIR_KEYS": [
+    "risk_all",
+    "cost_all",
+    "bhit_all",
+    "worst_week_mean",
+    "bR_bound_max"
+   ]
+  },
+  "experiments/rev1_counterfactual.py": {
+   "EST_SCALES": {
+    "est": 1.0,
+    "est085": 0.85,
+    "est115": 1.15
+   }
+  },
+  "experiments/rev1_ladder.py": {
+   "EST_SCALES": {
+    "est": 1.0,
+    "est085": 0.85,
+    "est115": 1.15
+   },
+   "SOURCES": [
+    "ideal",
+    "est",
+    "est085",
+    "est115"
+   ],
+   "MULTS": [
+    0.7,
+    0.8,
+    0.9,
+    1.1,
+    1.2,
+    1.3,
+    1.5
+   ],
+   "CF_KEY": {
+    "ideal": "lam10",
+    "est": "est_lam10",
+    "est085": "est085_lam10",
+    "est115": "est115_lam10"
+   },
+   "CF_GROUP": {
+    "ideal": "lam",
+    "est": "est",
+    "est085": "est085",
+    "est115": "est115"
+   }
+  },
+  "experiments/rev2_chained_pb.py": {
+   "EPS": 1e-12,
+   "_not_literal": [
+    "LAMBDAS"
+   ]
+  },
+  "experiments/slurm_rev2/make_lists.py": {
+   "SCALES": [
+    0.7,
+    0.75,
+    0.8,
+    0.9,
+    0.95,
+    1.05,
+    1.1,
+    1.2,
+    1.25,
+    1.3
+   ],
+   "WIDE_MS": "0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3,1.5,1.75,2.0",
+   "_not_literal": [
+    "SEEDS"
+   ]
+  },
+  "src/citylearn_env.py": {
+   "_not_literal": [
+    "_CACHE"
+   ]
+  },
+  "src/comfort_fallback.py": {},
+  "experiments/rev2_check_repro.py": {},
+  "experiments/rev2_mpc_rollout.py": {
+   "Q_TOL": 0.001
+  },
+  "experiments/rev2_offline.py": {
+   "EPS": 1e-12,
+   "ALPHAS": [
+    0.1,
+    0.2,
+    0.3
+   ],
+   "N_BOOT": 2000,
+   "SOURCES": [
+    "ideal",
+    "est",
+    "est085",
+    "est115"
+   ],
+   "N_BLEND": 11,
+   "TOL": 1e-09,
+   "BOOT_KEYS": [
+    "cert_rate",
+    "R_bound_est",
+    "R_dep_est",
+    "hit",
+    "cost_all",
+    "cost_cert",
+    "dist_hit_all",
+    "bhit_all",
+    "worst_bldg_longrun"
+   ],
+   "STD_PAIRS": [
+    [
+     "cert_rate",
+     "cert_rate"
+    ],
+    [
+     "R_bound_est",
+     "R_bound_est"
+    ],
+    [
+     "R_dep_est",
+     "risk_all"
+    ],
+    [
+     "cost_all",
+     "cost_all"
+    ],
+    [
+     "hit",
+     "hit"
+    ],
+    [
+     "cost_cert",
+     "cost_cert"
+    ],
+    [
+     "abstain_risk",
+     "abstain_risk"
+    ]
+   ],
+   "PB_PAIRS": [
+    [
+     "cert_rate",
+     "cert_rate"
+    ],
+    [
+     "R_dep_est",
+     "risk_all"
+    ],
+    [
+     "cost_all",
+     "cost_all"
+    ],
+    [
+     "bcert_rate",
+     "bcert_rate"
+    ],
+    [
+     "bhit_all",
+     "bhit_all"
+    ],
+    [
+     "bR_bound_max",
+     "bR_bound_max"
+    ],
+    [
+     "worst_bldg_longrun",
+     "worst_bldg_longrun"
+    ],
+    [
+     "dist_hit_all",
+     "dist_hit_all"
+    ],
+    [
+     "worst_week_mean",
+     "worst_week_mean"
+    ]
+   ],
+   "_not_literal": [
+    "H"
+   ]
+  },
+  "src/mpc_controller.py": {
+   "KNOWN_ACTIONS": [
+    "cooling_device",
+    "cooling_or_heating_device",
+    "dhw_storage",
+    "electrical_storage"
+   ]
+  }
+ },
+ "cli_defaults": {
+  "experiments/rev1_train.py": {
+   "setting": {
+    "choices": [
+     "M",
+     "T"
+    ],
+    "required": true
+   },
+   "seed": {
+    "required": true
+   },
+   "kind": {
+    "choices": "rc.KINDS",
+    "required": true
+   },
+   "train_episodes": {
+    "default": 25
+   },
+   "lagr_lr": {
+    "default": 10.0
+   },
+   "days": {
+    "default": null
+   },
+   "model_dir": {
+    "required": true
+   }
+  },
+  "experiments/rev1_prep.py": {
+   "setting": {
+    "choices": [
+     "M",
+     "T"
+    ],
+    "required": true
+   },
+   "seed": {
+    "default": 0
+   },
+   "days": {
+    "default": null
+   },
+   "out_dir": {
+    "required": true
+   }
+  },
+  "experiments/rev1_counterfactual.py": {
+   "setting": {
+    "choices": [
+     "M",
+     "T"
+    ],
+    "required": true
+   },
+   "seed": {
+    "required": true
+   },
+   "n_lambda": {
+    "default": 11
+   },
+   "days": {
+    "default": null
+   },
+   "model_dir": {
+    "required": true
+   },
+   "prep_dir": {
+    "required": true
+   },
+   "output_dir": {
+    "required": true
+   },
+   "only": {
+    "default": null
+   }
+  },
+  "experiments/rev1_ladder.py": {
+   "setting": {
+    "choices": [
+     "M",
+     "T"
+    ],
+    "required": true
+   },
+   "seed": {
+    "required": true
+   },
+   "days": {
+    "default": null
+   },
+   "prep_dir": {},
+   "cf_dir": {},
+   "output_dir": {
+    "required": true
+   },
+   "sources": {
+    "default": "','.join(SOURCES)"
+   },
+   "mults": {
+    "default": "','.join((str(m) for m in MULTS))"
+   },
+   "merge": {
+    "action": "store_true"
+   }
+  },
+  "experiments/rev1_chained.py": {
+   "setting": {
+    "choices": [
+     "M",
+     "T"
+    ],
+    "required": true
+   },
+   "seed": {
+    "required": true
+   },
+   "family": {
+    "choices": [
+     "sac",
+     "cost",
+     "lagrdi"
+    ],
+    "required": true
+   },
+   "twin": {
+    "choices": [
+     "exact",
+     "arx",
+     "arxnoise"
+    ],
+    "required": true
+   },
+   "anchor": {
+    "choices": [
+     "ideal",
+     "est"
+    ],
+    "required": true
+   },
+   "alphas": {
+    "default": "','.join((str(a) for a in ALPHAS))"
+   },
+   "W": {
+    "default": 14
+   },
+   "temp_sd": {
+    "default": 0.5
+   },
+   "soc_sd": {
+    "default": 0.1
+   },
+   "days": {
+    "default": null
+   },
+   "model_dir": {
+    "required": true
+   },
+   "prep_dir": {
+    "required": true
+   },
+   "output_dir": {
+    "required": true
+   }
+  },
+  "experiments/rev1_chained_split.py": {
+   "setting": {
+    "choices": [
+     "M",
+     "T"
+    ],
+    "required": true
+   },
+   "seed": {
+    "required": true
+   },
+   "mode": {
+    "choices": [
+     "baseline",
+     "split_fb"
+    ],
+    "required": true
+   },
+   "anchor": {
+    "choices": "sorted(SCALES)",
+    "required": true
+   },
+   "alphas": {
+    "required": true
+   },
+   "W": {
+    "default": 14
+   },
+   "days": {
+    "default": null
+   },
+   "model_dir": {
+    "required": true
+   },
+   "prep_dir": {
+    "required": true
+   },
+   "cf_dir": {
+    "required": true
+   },
+   "output_dir": {
+    "required": true
+   }
+  },
+  "experiments/rev1_chained_split_pb.py": {
+   "setting": {
+    "choices": [
+     "M",
+     "T"
+    ],
+    "required": true
+   },
+   "seed": {
+    "required": true
+   },
+   "anchor": {
+    "choices": "sorted(SCALES)",
+    "required": true
+   },
+   "alphas": {
+    "required": true
+   },
+   "W": {
+    "default": 14
+   },
+   "days": {
+    "default": null
+   },
+   "model_dir": {
+    "required": true
+   },
+   "prep_dir": {
+    "required": true
+   },
+   "cf_dir": {
+    "required": true
+   },
+   "output_dir": {
+    "required": true
+   }
+  },
+  "experiments/rev1_chained_split_pb_chronos.py": {},
+  "experiments/rev2_chained_pb.py": {
+   "setting": {
+    "choices": [
+     "M",
+     "T"
+    ],
+    "required": true
+   },
+   "seed": {
+    "required": true
+   },
+   "mode": {
+    "choices": [
+     "district",
+     "pb_split"
+    ],
+    "required": true
+   },
+   "anchor": {
+    "choices": [
+     "ideal",
+     "est"
+    ],
+    "required": true
+   },
+   "scale": {
+    "default": 1.0
+   },
+   "fc_sd": {
+    "default": 0.0
+   },
+   "fc_rho": {
+    "default": 0.9
+   },
+   "alpha": {
+    "required": true
+   },
+   "W": {
+    "default": 14
+   },
+   "half1": {
+    "default": 7
+   },
+   "half2": {
+    "default": 7
+   },
+   "ms": {
+    "default": "','.join((str(m) for m in MS_R1))"
+   },
+   "twin": {
+    "default": "exact",
+    "choices": [
+     "exact",
+     "arx"
+    ]
+   },
+   "arx_qscale": {
+    "default": 1.0
+   },
+   "temp_sd": {
+    "default": 0.0
+   },
+   "soc_sd": {
+    "default": 0.0
+   },
+   "days": {
+    "default": null
+   },
+   "tag": {
+    "required": true
+   },
+   "model_dir": {
+    "required": true
+   },
+   "prep_dir": {
+    "required": true
+   },
+   "cf_dir": {
+    "required": true
+   },
+   "output_dir": {
+    "required": true
+   }
+  },
+  "experiments/rolling_eval.py": {
+   "setting": {
+    "choices": "sorted(SETTINGS)",
+    "required": true
+   },
+   "seed": {
+    "default": 0
+   },
+   "train_episodes": {
+    "default": 25
+   },
+   "n_lambda": {
+    "default": 11
+   },
+   "output_dir": {
+    "default": "results_rolling"
+   }
+  },
+  "experiments/rolling_eval_tx.py": {
+   "seed": {
+    "default": 0
+   },
+   "train_episodes": {
+    "default": 25
+   },
+   "n_lambda": {
+    "default": 11
+   },
+   "n_buildings": {
+    "default": null
+   },
+   "days": {
+    "default": null
+   },
+   "output_dir": {
+    "default": "results_tx"
+   }
+  },
+  "experiments/chained_eval.py": {
+   "setting": {
+    "choices": [
+     "M",
+     "X"
+    ],
+    "required": true
+   },
+   "seed": {
+    "default": 0
+   },
+   "train_episodes": {
+    "default": 25
+   },
+   "n_lambda": {
+    "default": 11
+   },
+   "days": {
+    "default": null
+   },
+   "output_dir": {
+    "default": "results_chained"
+   }
+  },
+  "experiments/lagrangian_eval.py": {
+   "seed": {
+    "default": 0
+   },
+   "train_episodes": {
+    "default": 25
+   },
+   "lr": {
+    "default": 10.0
+   },
+   "output_dir": {
+    "default": "results_rolling"
+   },
+   "thresholds": {
+    "default": "0.1,0.2"
+   },
+   "tag": {
+    "default": ""
+   }
+  },
+  "experiments/rev2_check_repro.py": {},
+  "experiments/rev2_mpc_rollout.py": {
+   "setting": {
+    "choices": [
+     "M",
+     "T"
+    ],
+    "required": true
+   },
+   "theta": {
+    "required": true
+   },
+   "period": {
+    "default": "eval",
+    "choices": [
+     "eval",
+     "train"
+    ]
+   },
+   "horizon": {
+    "default": 24
+   },
+   "rho": {
+    "default": 100.0
+   },
+   "no_battery": {
+    "action": "store_true"
+   },
+   "days": {
+    "default": null
+   },
+   "prep_dir": {
+    "required": true
+   },
+   "cf_dir": {
+    "required": true
+   },
+   "output_dir": {
+    "required": true
+   },
+   "tag": {
+    "default": ""
+   },
+   "bench_sac": {
+    "action": "store_true"
+   },
+   "model_dir": {
+    "default": null
+   }
+  },
+  "experiments/rev2_offline.py": {}
+ },
+ "class_defaults": {
+  "src/rev1_tools.py": {
+   "PriceCostReward": {
+    "use_price": true
+   },
+   "DemandEstimator": {
+    "ridge": 0.01
+   },
+   "ArxTwin": {
+    "ridge": 0.001
+   }
+  }
+ },
+ "anchor_gains": {
+  "M": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ideal_load": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "estimated_load": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rule": "lowest occupied-hour violation rate on June over [0.8, 0.9, 1.0, 1.1, 1.2]"
+  },
+  "T": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ideal_load": [
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "estimated_load": [
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "rule": "lowest occupied-hour violation rate on June over [0.8, 0.9, 1.0, 1.1, 1.2]"
+  }
+ },
+ "sac": {
+  "citylearn_defaults": {
+   "hidden_dimension": [
+    256,
+    256
+   ],
+   "discount": 0.99,
+   "tau": 0.005,
+   "alpha": 0.2,
+   "lr": 0.0003,
+   "batch_size": 256,
+   "replay_buffer_capacity": 100000,
+   "standardize_start_time_step": "episode_time_steps - 1",
+   "end_exploration_time_step": "episode_time_steps",
+   "action_scaling_coefficient": 0.5,
+   "reward_scaling": 5.0,
+   "update_per_time_step": 2
+  },
+  "train_episodes": 25,
+  "lagrangian_multiplier_lr": 10.0,
+  "reward_performance_policy": "citylearn.reward_function.SolarPenaltyReward",
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "arx_regressors": {
+  "M": [
+   "T_prev",
+   "To",
+   "To_minus_Tprev",
+   "sd",
+   "sf",
+   "occ",
+   "Q",
+   "Q_prev",
+   "sin_h",
+   "cos_h",
+   "const"
+  ],
+  "T": [
+   "T_prev",
+   "To",
+   "To_minus_Tprev",
+   "sd",
+   "sf",
+   "occ",
+   "Q",
+   "Q_prev",
+   "sin_h",
+   "cos_h",
+   "const"
+  ]
+ },
+ "train_period": {
+  "M": [
+   "citylearn_challenge_2023_phase_3_1",
+   0,
+   720
+  ],
+  "T": [
+   3624,
+   4344
+  ]
+ }
+}

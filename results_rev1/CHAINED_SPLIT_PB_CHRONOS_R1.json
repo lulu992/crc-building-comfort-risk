@@ -1,0 +1,1854 @@
+{
+ "results": {
+  "M|chronos|pb_split": {
+   "0.2": {
+    "n_seeds": 10,
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "point": {
+     "risk_all": 0.04105618931303868,
+     "cost_all": 0.857628060796158,
+     "cert_rate": 0.6666666666666666,
+     "dist_hit_all": 1.0,
+     "worst_week_mean": 0.09702205275356104,
+     "worst_exceed_all": 0.0,
+     "fallback_rate_district": 0.0,
+     "bcert_rate": 0.8888888888888888,
+     "bhit_all": 1.0,
+     "worst_bldg_longrun": 0.06442052908119769,
+     "bhit_cert": 1.0,
+     "worst_bldg_longrun_pooled": 0.06440263824828177,
+     "bR_bound_max": 0.056536991989778365,
+     "bcert_per_building": {
+      "Building_1": 0.8333333333333334,
+      "Building_2": 1.0,
+      "Building_3": 0.8333333333333334,
+      "Building_4": 0.6666666666666666,
+      "Building_5": 1.0,
+      "Building_6": 1.0
+     },
+     "b_fallback_rate": 0.3861111111111111,
+     "b_fallback_risk": 0.03445094762465841,
+     "m_hat_dist": {
+      "0.7": 0.1111111111111111,
+      "0.8": 0.19444444444444445,
+      "0.9": 0.08333333333333333,
+      "1.0": 0.5,
+      "1.1": 0.08333333333333333,
+      "1.2": 0.027777777777777776,
+      "1.3": 0.0,
+      "1.5": 0.0
+     },
+     "n_weeks": 60,
+     "n_buildings": 6
+    },
+    "seed_t95": {
+     "risk_all": [
+      0.03907151089679597,
+      0.043040867729281375
+     ],
+     "cost_all": [
+      0.8562335064520147,
+      0.8590226151403014
+     ],
+     "bhit_all": [
+      1.0,
+      1.0
+     ],
+     "worst_bldg_longrun": [
+      0.060649774166877404,
+      0.06819128399551798
+     ],
+     "bcert_rate": [
+      0.8888888888888888,
+      0.8888888888888891
+     ],
+     "worst_exceed_all": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "0.3": {
+    "n_seeds": 10,
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "point": {
+     "risk_all": 0.09634995777727327,
+     "cost_all": 0.8223708182582624,
+     "cert_rate": 1.0,
+     "dist_hit_all": 1.0,
+     "worst_week_mean": 0.2560223827800097,
+     "worst_exceed_all": 0.16666666666666666,
+     "fallback_rate_district": 0.0,
+     "bcert_rate": 1.0,
+     "bhit_all": 0.9722222222222222,
+     "worst_bldg_longrun": 0.156077355184498,
+     "bhit_cert": 0.9722222222222222,
+     "worst_bldg_longrun_pooled": 0.15607735518449803,
+     "bR_bound_max": 0.15607735518449803,
+     "bcert_per_building": {
+      "Building_1": 1.0,
+      "Building_2": 1.0,
+      "Building_3": 1.0,
+      "Building_4": 1.0,
+      "Building_5": 1.0,
+      "Building_6": 1.0
+     },
+     "b_fallback_rate": 0.25,
+     "b_fallback_risk": 0.034433305485937066,
+     "m_hat_dist": {
+      "0.7": 0.1111111111111111,
+      "0.8": 0.19444444444444445,
+      "0.9": 0.08333333333333333,
+      "1.0": 0.5,
+      "1.1": 0.08333333333333333,
+      "1.2": 0.027777777777777776,
+      "1.3": 0.0,
+      "1.5": 0.0
+     },
+     "n_weeks": 60,
+     "n_buildings": 6
+    },
+    "seed_t95": {
+     "risk_all": [
+      0.09487634161235904,
+      0.09782357394218748
+     ],
+     "cost_all": [
+      0.8214422942493769,
+      0.8232993422671477
+     ],
+     "bhit_all": [
+      0.972222222222222,
+      0.9722222222222222
+     ],
+     "worst_bldg_longrun": [
+      0.15123961236287883,
+      0.16091509800611717
+     ],
+     "bcert_rate": [
+      1.0,
+      1.0
+     ],
+     "worst_exceed_all": [
+      0.16666666666666666,
+      0.1666666666666667
+     ]
+    }
+   }
+  },
+  "M|est|pb_split": {
+   "0.2": {
+    "n_seeds": 10,
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "point": {
+     "risk_all": 0.08317425841388801,
+     "cost_all": 0.9000415259396584,
+     "cert_rate": 0.0,
+     "dist_hit_all": 0.8333333333333334,
+     "worst_week_mean": 0.21613870908370744,
+     "worst_exceed_all": 0.3333333333333333,
+     "fallback_rate_district": 0.0,
+     "bcert_rate": 0.6666666666666666,
+     "bhit_all": 0.8638888888888889,
+     "worst_bldg_longrun": 0.143108162526273,
+     "bhit_cert": 0.9625,
+     "worst_bldg_longrun_pooled": 0.14310816252627304,
+     "bR_bound_max": 0.05060868220806108,
+     "bcert_per_building": {
+      "Building_1": 0.6666666666666666,
+      "Building_2": 1.0,
+      "Building_3": 0.3333333333333333,
+      "Building_4": 0.5,
+      "Building_5": 0.5,
+      "Building_6": 1.0
+     },
+     "b_fallback_rate": 0.5833333333333334,
+     "b_fallback_risk": 0.10963510478074884,
+     "m_hat_dist": {
+      "0.7": 0.05555555555555555,
+      "0.8": 0.16666666666666666,
+      "0.9": 0.08333333333333333,
+      "1.0": 0.4444444444444444,
+      "1.1": 0.1111111111111111,
+      "1.2": 0.08333333333333333,
+      "1.3": 0.027777777777777776,
+      "1.5": 0.027777777777777776
+     },
+     "n_weeks": 60,
+     "n_buildings": 6
+    },
+    "seed_t95": {
+     "risk_all": [
+      0.08281041256683058,
+      0.08353810426094543
+     ],
+     "cost_all": [
+      0.8996195585221984,
+      0.9004634933571181
+     ],
+     "bhit_all": [
+      0.8492277777777778,
+      0.87855
+     ],
+     "worst_bldg_longrun": [
+      0.1426593530024635,
+      0.14355697205008253
+     ],
+     "bcert_rate": [
+      0.6666666666666666,
+      0.6666666666666669
+     ],
+     "worst_exceed_all": [
+      0.3333333333333333,
+      0.3333333333333334
+     ]
+    }
+   },
+   "0.3": {
+    "n_seeds": 10,
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "point": {
+     "risk_all": 0.13770331693358973,
+     "cost_all": 0.8572016407676297,
+     "cert_rate": 0.3333333333333333,
+     "dist_hit_all": 0.8333333333333334,
+     "worst_week_mean": 0.28490106249836455,
+     "worst_exceed_all": 0.3333333333333333,
+     "fallback_rate_district": 0.0,
+     "bcert_rate": 0.8611111111111112,
+     "bhit_all": 0.8888888888888888,
+     "worst_bldg_longrun": 0.2107307310275889,
+     "bhit_cert": 0.9032258064516129,
+     "worst_bldg_longrun_pooled": 0.2107307310275889,
+     "bR_bound_max": 0.2107307310275889,
+     "bcert_per_building": {
+      "Building_1": 0.8333333333333334,
+      "Building_2": 1.0,
+      "Building_3": 0.8333333333333334,
+      "Building_4": 0.8333333333333334,
+      "Building_5": 0.6666666666666666,
+      "Building_6": 1.0
+     },
+     "b_fallback_rate": 0.3888888888888889,
+     "b_fallback_risk": 0.11943779822547462,
+     "m_hat_dist": {
+      "0.7": 0.027777777777777776,
+      "0.8": 0.19444444444444445,
+      "0.9": 0.08333333333333333,
+      "1.0": 0.4444444444444444,
+      "1.1": 0.1111111111111111,
+      "1.2": 0.08333333333333333,
+      "1.3": 0.027777777777777776,
+      "1.5": 0.027777777777777776
+     },
+     "n_weeks": 60,
+     "n_buildings": 6
+    },
+    "seed_t95": {
+     "risk_all": [
+      0.1360182594433485,
+      0.1393883744238309
+     ],
+     "cost_all": [
+      0.8563185593102873,
+      0.8580847222249721
+     ],
+     "bhit_all": [
+      0.8888888888888888,
+      0.8888888888888891
+     ],
+     "worst_bldg_longrun": [
+      0.20038822517720134,
+      0.22107323687797648
+     ],
+     "bcert_rate": [
+      0.8611111111111109,
+      0.8611111111111112
+     ],
+     "worst_exceed_all": [
+      0.3333333333333333,
+      0.3333333333333334
+     ]
+    }
+   }
+  },
+  "M|ideal|pb_split": {
+   "0.2": {
+    "n_seeds": 10,
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "point": {
+     "risk_all": 0.05762895422915438,
+     "cost_all": 0.8592621532214646,
+     "cert_rate": 0.6666666666666666,
+     "dist_hit_all": 0.9833333333333333,
+     "worst_week_mean": 0.17561213134019027,
+     "worst_exceed_all": 0.3333333333333333,
+     "fallback_rate_district": 0.0,
+     "bcert_rate": 0.9166666666666666,
+     "bhit_all": 0.9194444444444444,
+     "worst_bldg_longrun": 0.08700492054529321,
+     "bhit_cert": 0.9424242424242424,
+     "worst_bldg_longrun_pooled": 0.08377519650811577,
+     "bR_bound_max": 0.08377519650811577,
+     "bcert_per_building": {
+      "Building_1": 1.0,
+      "Building_2": 1.0,
+      "Building_3": 0.8333333333333334,
+      "Building_4": 0.8333333333333334,
+      "Building_5": 0.8333333333333334,
+      "Building_6": 1.0
+     },
+     "b_fallback_rate": 0.3888888888888889,
+     "b_fallback_risk": 0.038885919980640477,
+     "m_hat_dist": {
+      "0.7": 0.1111111111111111,
+      "0.8": 0.1388888888888889,
+      "0.9": 0.25,
+      "1.0": 0.4166666666666667,
+      "1.1": 0.08333333333333333,
+      "1.2": 0.0,
+      "1.3": 0.0,
+      "1.5": 0.0
+     },
+     "n_weeks": 60,
+     "n_buildings": 6
+    },
+    "seed_t95": {
+     "risk_all": [
+      0.05309637488230149,
+      0.062161533576007254
+     ],
+     "cost_all": [
+      0.8581881986074738,
+      0.860336107835455
+     ],
+     "bhit_all": [
+      0.913161111111111,
+      0.9257277777777776
+     ],
+     "worst_bldg_longrun": [
+      0.060960518193392155,
+      0.11304932289719427
+     ],
+     "bcert_rate": [
+      0.9166666666666666,
+      0.9166666666666666
+     ],
+     "worst_exceed_all": [
+      0.3333333333333333,
+      0.3333333333333334
+     ]
+    }
+   },
+   "0.3": {
+    "n_seeds": 10,
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "point": {
+     "risk_all": 0.08866760606941061,
+     "cost_all": 0.8332485975717154,
+     "cert_rate": 1.0,
+     "dist_hit_all": 1.0,
+     "worst_week_mean": 0.26796738971041417,
+     "worst_exceed_all": 0.23333333333333334,
+     "fallback_rate_district": 0.0,
+     "bcert_rate": 1.0,
+     "bhit_all": 0.9611111111111111,
+     "worst_bldg_longrun": 0.17491119416585257,
+     "bhit_cert": 0.9611111111111111,
+     "worst_bldg_longrun_pooled": 0.17491119416585255,
+     "bR_bound_max": 0.17491119416585255,
+     "bcert_per_building": {
+      "Building_1": 1.0,
+      "Building_2": 1.0,
+      "Building_3": 1.0,
+      "Building_4": 1.0,
+      "Building_5": 1.0,
+      "Building_6": 1.0
+     },
+     "b_fallback_rate": 0.3333333333333333,
+     "b_fallback_risk": 0.035651154401154406,
+     "m_hat_dist": {
+      "0.7": 0.1111111111111111,
+      "0.8": 0.1388888888888889,
+      "0.9": 0.25,
+      "1.0": 0.4166666666666667,
+      "1.1": 0.08333333333333333,
+      "1.2": 0.0,
+      "1.3": 0.0,
+      "1.5": 0.0
+     },
+     "n_weeks": 60,
+     "n_buildings": 6
+    },
+    "seed_t95": {
+     "risk_all": [
+      0.08627149769222782,
+      0.0910637144465934
+     ],
+     "cost_all": [
+      0.8320853163890947,
+      0.8344118787543364
+     ],
+     "bhit_all": [
+      0.9508504707441192,
+      0.9713717514781028
+     ],
+     "worst_bldg_longrun": [
+      0.17041917100169587,
+      0.17940321733000927
+     ],
+     "bcert_rate": [
+      1.0,
+      1.0
+     ],
+     "worst_exceed_all": [
+      0.17176949113138276,
+      0.29489717553528383
+     ]
+    }
+   }
+  },
+  "T|chronos|pb_split": {
+   "0.2": {
+    "n_seeds": 10,
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "point": {
+     "risk_all": 0.08935614908109703,
+     "cost_all": 0.8134861900221418,
+     "cert_rate": 0.65,
+     "dist_hit_all": 1.0,
+     "worst_week_mean": 0.3758684501223994,
+     "worst_exceed_all": 0.8,
+     "fallback_rate_district": 0.0,
+     "bcert_rate": 0.9733333333333334,
+     "bhit_all": 0.8358333333333333,
+     "worst_bldg_longrun": 0.1846532611882808,
+     "bhit_cert": 0.848458904109589,
+     "worst_bldg_longrun_pooled": 0.15908061566743517,
+     "bR_bound_max": 0.1486639490007685,
+     "bcert_per_building": {
+      "resstock-amy2018-2021-release-1-112223": 1.0,
+      "resstock-amy2018-2021-release-1-133435": 1.0,
+      "resstock-amy2018-2021-release-1-166568": 1.0,
+      "resstock-amy2018-2021-release-1-216680": 1.0,
+      "resstock-amy2018-2021-release-1-224341": 1.0,
+      "resstock-amy2018-2021-release-1-237652": 0.9833333333333333,
+      "resstock-amy2018-2021-release-1-243797": 0.9833333333333333,
+      "resstock-amy2018-2021-release-1-280890": 1.0,
+      "resstock-amy2018-2021-release-1-290742": 1.0,
+      "resstock-amy2018-2021-release-1-294190": 1.0,
+      "resstock-amy2018-2021-release-1-297989": 1.0,
+      "resstock-amy2018-2021-release-1-346066": 1.0,
+      "resstock-amy2018-2021-release-1-400973": 0.8333333333333334,
+      "resstock-amy2018-2021-release-1-412815": 1.0,
+      "resstock-amy2018-2021-release-1-449318": 1.0,
+      "resstock-amy2018-2021-release-1-486996": 1.0,
+      "resstock-amy2018-2021-release-1-512927": 0.8333333333333334,
+      "resstock-amy2018-2021-release-1-85296": 1.0,
+      "resstock-amy2018-2021-release-1-94184": 0.8333333333333334,
+      "resstock-amy2018-2021-release-1-97045": 1.0
+     },
+     "b_fallback_rate": 0.2925,
+     "b_fallback_risk": 0.05744780887156796,
+     "m_hat_dist": {
+      "0.7": 0.0,
+      "0.8": 0.03333333333333333,
+      "0.9": 0.05,
+      "1.0": 0.7208333333333333,
+      "1.1": 0.19,
+      "1.2": 0.0033333333333333335,
+      "1.3": 0.0025,
+      "1.5": 0.0
+     },
+     "n_weeks": 60,
+     "n_buildings": 20
+    },
+    "seed_t95": {
+     "risk_all": [
+      0.08635344588357345,
+      0.09235885227862063
+     ],
+     "cost_all": [
+      0.8111890762260597,
+      0.815783303818224
+     ],
+     "bhit_all": [
+      0.8264924868037681,
+      0.8451741798628983
+     ],
+     "worst_bldg_longrun": [
+      0.16744531385142827,
+      0.2018612085251333
+     ],
+     "bcert_rate": [
+      0.9708199999999999,
+      0.9758466666666666
+     ],
+     "worst_exceed_all": [
+      0.7059596776790815,
+      0.8940403223209183
+     ]
+    }
+   },
+   "0.3": {
+    "n_seeds": 10,
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "point": {
+     "risk_all": 0.17343260589962461,
+     "cost_all": 0.7715097997882882,
+     "cert_rate": 0.6666666666666666,
+     "dist_hit_all": 0.9833333333333333,
+     "worst_week_mean": 0.521305296585713,
+     "worst_exceed_all": 0.8666666666666667,
+     "fallback_rate_district": 0.0,
+     "bcert_rate": 0.9833333333333333,
+     "bhit_all": 0.7858333333333334,
+     "worst_bldg_longrun": 0.2750735165434317,
+     "bhit_cert": 0.7991525423728814,
+     "worst_bldg_longrun_pooled": 0.25070833741252996,
+     "bR_bound_max": 0.25070833741252996,
+     "bcert_per_building": {
+      "resstock-amy2018-2021-release-1-112223": 1.0,
+      "resstock-amy2018-2021-release-1-133435": 1.0,
+      "resstock-amy2018-2021-release-1-166568": 1.0,
+      "resstock-amy2018-2021-release-1-216680": 1.0,
+      "resstock-amy2018-2021-release-1-224341": 1.0,
+      "resstock-amy2018-2021-release-1-237652": 1.0,
+      "resstock-amy2018-2021-release-1-243797": 1.0,
+      "resstock-amy2018-2021-release-1-280890": 1.0,
+      "resstock-amy2018-2021-release-1-290742": 1.0,
+      "resstock-amy2018-2021-release-1-294190": 1.0,
+      "resstock-amy2018-2021-release-1-297989": 1.0,
+      "resstock-amy2018-2021-release-1-346066": 1.0,
+      "resstock-amy2018-2021-release-1-400973": 0.8333333333333334,
+      "resstock-amy2018-2021-release-1-412815": 1.0,
+      "resstock-amy2018-2021-release-1-449318": 1.0,
+      "resstock-amy2018-2021-release-1-486996": 1.0,
+      "resstock-amy2018-2021-release-1-512927": 1.0,
+      "resstock-amy2018-2021-release-1-85296": 1.0,
+      "resstock-amy2018-2021-release-1-94184": 0.8333333333333334,
+      "resstock-amy2018-2021-release-1-97045": 1.0
+     },
+     "b_fallback_rate": 0.1825,
+     "b_fallback_risk": 0.08086164668297444,
+     "m_hat_dist": {
+      "0.7": 0.0,
+      "0.8": 0.03333333333333333,
+      "0.9": 0.05,
+      "1.0": 0.7041666666666667,
+      "1.1": 0.1925,
+      "1.2": 0.0075,
+      "1.3": 0.0125,
+      "1.5": 0.0
+     },
+     "n_weeks": 60,
+     "n_buildings": 20
+    },
+    "seed_t95": {
+     "risk_all": [
+      0.16814321986159925,
+      0.17872199193764998
+     ],
+     "cost_all": [
+      0.7691322178271917,
+      0.7738873817493851
+     ],
+     "bhit_all": [
+      0.767396273056091,
+      0.8042703936105757
+     ],
+     "worst_bldg_longrun": [
+      0.2549188464385203,
+      0.2952281866483431
+     ],
+     "bcert_rate": [
+      0.9833333333333331,
+      0.9833333333333333
+     ],
+     "worst_exceed_all": [
+      0.7912666666666666,
+      0.9420666666666666
+     ]
+    }
+   }
+  },
+  "T|est|pb_split": {
+   "0.2": {
+    "n_seeds": 10,
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "point": {
+     "risk_all": 0.12698568583387365,
+     "cost_all": 0.8526030998655656,
+     "cert_rate": 0.0,
+     "dist_hit_all": 1.0,
+     "worst_week_mean": 0.6543163453072257,
+     "worst_exceed_all": 1.0,
+     "fallback_rate_district": 0.0,
+     "bcert_rate": 0.8083333333333333,
+     "bhit_all": 0.775,
+     "worst_bldg_longrun": 0.5583873536239266,
+     "bhit_cert": 0.8762886597938144,
+     "worst_bldg_longrun_pooled": 0.5583873536239264,
+     "bR_bound_max": 0.1218165735193599,
+     "bcert_per_building": {
+      "resstock-amy2018-2021-release-1-112223": 1.0,
+      "resstock-amy2018-2021-release-1-133435": 0.6666666666666666,
+      "resstock-amy2018-2021-release-1-166568": 1.0,
+      "resstock-amy2018-2021-release-1-216680": 1.0,
+      "resstock-amy2018-2021-release-1-224341": 0.0,
+      "resstock-amy2018-2021-release-1-237652": 0.6666666666666666,
+      "resstock-amy2018-2021-release-1-243797": 1.0,
+      "resstock-amy2018-2021-release-1-280890": 1.0,
+      "resstock-amy2018-2021-release-1-290742": 1.0,
+      "resstock-amy2018-2021-release-1-294190": 0.8333333333333334,
+      "resstock-amy2018-2021-release-1-297989": 1.0,
+      "resstock-amy2018-2021-release-1-346066": 1.0,
+      "resstock-amy2018-2021-release-1-400973": 0.0,
+      "resstock-amy2018-2021-release-1-412815": 1.0,
+      "resstock-amy2018-2021-release-1-449318": 1.0,
+      "resstock-amy2018-2021-release-1-486996": 1.0,
+      "resstock-amy2018-2021-release-1-512927": 0.3333333333333333,
+      "resstock-amy2018-2021-release-1-85296": 1.0,
+      "resstock-amy2018-2021-release-1-94184": 0.8333333333333334,
+      "resstock-amy2018-2021-release-1-97045": 0.8333333333333334
+     },
+     "b_fallback_rate": 0.45666666666666667,
+     "b_fallback_risk": 0.1719121531775097,
+     "m_hat_dist": {
+      "0.7": 0.0,
+      "0.8": 0.008333333333333333,
+      "0.9": 0.058333333333333334,
+      "1.0": 0.3933333333333333,
+      "1.1": 0.31583333333333335,
+      "1.2": 0.16333333333333333,
+      "1.3": 0.043333333333333335,
+      "1.5": 0.0175
+     },
+     "n_weeks": 60,
+     "n_buildings": 20
+    },
+    "seed_t95": {
+     "risk_all": [
+      0.12302949662107893,
+      0.13094187504666843
+     ],
+     "cost_all": [
+      0.8510044307108009,
+      0.8542017690203303
+     ],
+     "bhit_all": [
+      0.7624333333333333,
+      0.7875666666666667
+     ],
+     "worst_bldg_longrun": [
+      0.5583873536239266,
+      0.5583873536239266
+     ],
+     "bcert_rate": [
+      0.8083333333333333,
+      0.8083333333333333
+     ],
+     "worst_exceed_all": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "0.3": {
+    "n_seeds": 10,
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "point": {
+     "risk_all": 0.1869687762766708,
+     "cost_all": 0.8133043840065801,
+     "cert_rate": 0.0,
+     "dist_hit_all": 1.0,
+     "worst_week_mean": 0.6840776174761474,
+     "worst_exceed_all": 1.0,
+     "fallback_rate_district": 0.0,
+     "bcert_rate": 0.8833333333333333,
+     "bhit_all": 0.7816666666666666,
+     "worst_bldg_longrun": 0.5583873536239266,
+     "bhit_cert": 0.8566037735849057,
+     "worst_bldg_longrun_pooled": 0.5583873536239264,
+     "bR_bound_max": 0.23452726236284394,
+     "bcert_per_building": {
+      "resstock-amy2018-2021-release-1-112223": 1.0,
+      "resstock-amy2018-2021-release-1-133435": 0.8333333333333334,
+      "resstock-amy2018-2021-release-1-166568": 1.0,
+      "resstock-amy2018-2021-release-1-216680": 1.0,
+      "resstock-amy2018-2021-release-1-224341": 0.0,
+      "resstock-amy2018-2021-release-1-237652": 1.0,
+      "resstock-amy2018-2021-release-1-243797": 1.0,
+      "resstock-amy2018-2021-release-1-280890": 1.0,
+      "resstock-amy2018-2021-release-1-290742": 1.0,
+      "resstock-amy2018-2021-release-1-294190": 1.0,
+      "resstock-amy2018-2021-release-1-297989": 1.0,
+      "resstock-amy2018-2021-release-1-346066": 1.0,
+      "resstock-amy2018-2021-release-1-400973": 0.5,
+      "resstock-amy2018-2021-release-1-412815": 1.0,
+      "resstock-amy2018-2021-release-1-449318": 1.0,
+      "resstock-amy2018-2021-release-1-486996": 1.0,
+      "resstock-amy2018-2021-release-1-512927": 0.3333333333333333,
+      "resstock-amy2018-2021-release-1-85296": 1.0,
+      "resstock-amy2018-2021-release-1-94184": 1.0,
+      "resstock-amy2018-2021-release-1-97045": 1.0
+     },
+     "b_fallback_rate": 0.345,
+     "b_fallback_risk": 0.21280975696646945,
+     "m_hat_dist": {
+      "0.7": 0.0,
+      "0.8": 0.008333333333333333,
+      "0.9": 0.05333333333333334,
+      "1.0": 0.3908333333333333,
+      "1.1": 0.31333333333333335,
+      "1.2": 0.16833333333333333,
+      "1.3": 0.04583333333333333,
+      "1.5": 0.02
+     },
+     "n_weeks": 60,
+     "n_buildings": 20
+    },
+    "seed_t95": {
+     "risk_all": [
+      0.18297413197670215,
+      0.19096342057663945
+     ],
+     "cost_all": [
+      0.8107856892102985,
+      0.8158230788028618
+     ],
+     "bhit_all": [
+      0.7643903562966831,
+      0.7989429770366502
+     ],
+     "worst_bldg_longrun": [
+      0.5583873536239266,
+      0.5583873536239266
+     ],
+     "bcert_rate": [
+      0.8833333333333331,
+      0.8833333333333333
+     ],
+     "worst_exceed_all": [
+      1.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "T|ideal|pb_split": {
+   "0.2": {
+    "n_seeds": 10,
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "point": {
+     "risk_all": 0.07068714407859926,
+     "cost_all": 0.816262682787692,
+     "cert_rate": 0.8166666666666667,
+     "dist_hit_all": 1.0,
+     "worst_week_mean": 0.3433209511937182,
+     "worst_exceed_all": 0.7666666666666667,
+     "fallback_rate_district": 0.0,
+     "bcert_rate": 0.9825,
+     "bhit_all": 0.9016666666666666,
+     "worst_bldg_longrun": 0.1696740930885235,
+     "bhit_cert": 0.9083969465648855,
+     "worst_bldg_longrun_pooled": 0.13951863354037267,
+     "bR_bound_max": 0.12634298103499397,
+     "bcert_per_building": {
+      "resstock-amy2018-2021-release-1-112223": 1.0,
+      "resstock-amy2018-2021-release-1-133435": 1.0,
+      "resstock-amy2018-2021-release-1-166568": 1.0,
+      "resstock-amy2018-2021-release-1-216680": 1.0,
+      "resstock-amy2018-2021-release-1-224341": 1.0,
+      "resstock-amy2018-2021-release-1-237652": 0.9833333333333333,
+      "resstock-amy2018-2021-release-1-243797": 1.0,
+      "resstock-amy2018-2021-release-1-280890": 1.0,
+      "resstock-amy2018-2021-release-1-290742": 1.0,
+      "resstock-amy2018-2021-release-1-294190": 1.0,
+      "resstock-amy2018-2021-release-1-297989": 1.0,
+      "resstock-amy2018-2021-release-1-346066": 1.0,
+      "resstock-amy2018-2021-release-1-400973": 0.8333333333333334,
+      "resstock-amy2018-2021-release-1-412815": 1.0,
+      "resstock-amy2018-2021-release-1-449318": 1.0,
+      "resstock-amy2018-2021-release-1-486996": 1.0,
+      "resstock-amy2018-2021-release-1-512927": 0.8333333333333334,
+      "resstock-amy2018-2021-release-1-85296": 1.0,
+      "resstock-amy2018-2021-release-1-94184": 1.0,
+      "resstock-amy2018-2021-release-1-97045": 1.0
+     },
+     "b_fallback_rate": 0.2866666666666667,
+     "b_fallback_risk": 0.03744200769087303,
+     "m_hat_dist": {
+      "0.7": 0.0,
+      "0.8": 0.025,
+      "0.9": 0.06666666666666667,
+      "1.0": 0.735,
+      "1.1": 0.16833333333333333,
+      "1.2": 0.0025,
+      "1.3": 0.0025,
+      "1.5": 0.0
+     },
+     "n_weeks": 60,
+     "n_buildings": 20
+    },
+    "seed_t95": {
+     "risk_all": [
+      0.06545452420196027,
+      0.07591976395523825
+     ],
+     "cost_all": [
+      0.8143200736534216,
+      0.8182052919219621
+     ],
+     "bhit_all": [
+      0.8860718434515382,
+      0.9172614898817952
+     ],
+     "worst_bldg_longrun": [
+      0.1524237026290325,
+      0.1869244835480145
+     ],
+     "bcert_rate": [
+      0.9806149999999999,
+      0.984385
+     ],
+     "worst_exceed_all": [
+      0.6514912642001098,
+      0.8818420691332234
+     ]
+    }
+   },
+   "0.3": {
+    "n_seeds": 10,
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "point": {
+     "risk_all": 0.1522568208626231,
+     "cost_all": 0.773888618051389,
+     "cert_rate": 0.8333333333333334,
+     "dist_hit_all": 1.0,
+     "worst_week_mean": 0.4981776946410718,
+     "worst_exceed_all": 0.8833333333333333,
+     "fallback_rate_district": 0.0,
+     "bcert_rate": 0.9916666666666667,
+     "bhit_all": 0.8408333333333333,
+     "worst_bldg_longrun": 0.2831732307262926,
+     "bhit_cert": 0.8478991596638655,
+     "worst_bldg_longrun_pooled": 0.24842931578225697,
+     "bR_bound_max": 0.24842931578225697,
+     "bcert_per_building": {
+      "resstock-amy2018-2021-release-1-112223": 1.0,
+      "resstock-amy2018-2021-release-1-133435": 1.0,
+      "resstock-amy2018-2021-release-1-166568": 1.0,
+      "resstock-amy2018-2021-release-1-216680": 1.0,
+      "resstock-amy2018-2021-release-1-224341": 1.0,
+      "resstock-amy2018-2021-release-1-237652": 1.0,
+      "resstock-amy2018-2021-release-1-243797": 1.0,
+      "resstock-amy2018-2021-release-1-280890": 1.0,
+      "resstock-amy2018-2021-release-1-290742": 1.0,
+      "resstock-amy2018-2021-release-1-294190": 1.0,
+      "resstock-amy2018-2021-release-1-297989": 1.0,
+      "resstock-amy2018-2021-release-1-346066": 1.0,
+      "resstock-amy2018-2021-release-1-400973": 0.8333333333333334,
+      "resstock-amy2018-2021-release-1-412815": 1.0,
+      "resstock-amy2018-2021-release-1-449318": 1.0,
+      "resstock-amy2018-2021-release-1-486996": 1.0,
+      "resstock-amy2018-2021-release-1-512927": 1.0,
+      "resstock-amy2018-2021-release-1-85296": 1.0,
+      "resstock-amy2018-2021-release-1-94184": 1.0,
+      "resstock-amy2018-2021-release-1-97045": 1.0
+     },
+     "b_fallback_rate": 0.20583333333333334,
+     "b_fallback_risk": 0.0639780245954954,
+     "m_hat_dist": {
+      "0.7": 0.0,
+      "0.8": 0.025833333333333333,
+      "0.9": 0.06666666666666667,
+      "1.0": 0.7191666666666666,
+      "1.1": 0.17,
+      "1.2": 0.009166666666666667,
+      "1.3": 0.009166666666666667,
+      "1.5": 0.0
+     },
+     "n_weeks": 60,
+     "n_buildings": 20
+    },
+    "seed_t95": {
+     "risk_all": [
+      0.14632342527307973,
+      0.15819021645216635
+     ],
+     "cost_all": [
+      0.7710280498443238,
+      0.7767491862584539
+     ],
+     "bhit_all": [
+      0.8172478056969015,
+      0.8644188609697652
+     ],
+     "worst_bldg_longrun": [
+      0.26197310184633005,
+      0.3043733596062551
+     ],
+     "bcert_rate": [
+      0.9916666666666667,
+      0.9916666666666669
+     ],
+     "worst_exceed_all": [
+      0.825745632100055,
+      0.9409210345666118
+     ]
+    }
+   }
+  }
+ },
+ "per_building": {
+  "M|chronos": {
+   "0.2": {
+    "Building_1": {
+     "risk_longrun": 0.03764233954451345,
+     "cert_rate": 0.8333333333333334,
+     "hit": 1.0
+    },
+    "Building_2": {
+     "risk_longrun": 0.017472722645356917,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "Building_3": {
+     "risk_longrun": 0.06440263824828177,
+     "cert_rate": 0.8333333333333334,
+     "hit": 1.0
+    },
+    "Building_4": {
+     "risk_longrun": 0.03974519632414369,
+     "cert_rate": 0.6666666666666666,
+     "hit": 1.0
+    },
+    "Building_5": {
+     "risk_longrun": 0.04672190252912759,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "Building_6": {
+     "risk_longrun": 0.04035233658680864,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    }
+   },
+   "0.3": {
+    "Building_1": {
+     "risk_longrun": 0.05257936507936508,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "Building_2": {
+     "risk_longrun": 0.1194435845940687,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "Building_3": {
+     "risk_longrun": 0.12920211066882895,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "Building_4": {
+     "risk_longrun": 0.053017280520140944,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "Building_5": {
+     "risk_longrun": 0.06778005061673792,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "Building_6": {
+     "risk_longrun": 0.15607735518449803,
+     "cert_rate": 1.0,
+     "hit": 0.8333333333333334
+    }
+   }
+  },
+  "M|est": {
+   "0.2": {
+    "Building_1": {
+     "risk_longrun": 0.0809265010351967,
+     "cert_rate": 0.6666666666666666,
+     "hit": 0.8333333333333334
+    },
+    "Building_2": {
+     "risk_longrun": 0.004991779320423822,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "Building_3": {
+     "risk_longrun": 0.11712601707349607,
+     "cert_rate": 0.3333333333333333,
+     "hit": 0.75
+    },
+    "Building_4": {
+     "risk_longrun": 0.10228440831987744,
+     "cert_rate": 0.5,
+     "hit": 0.8333333333333334
+    },
+    "Building_5": {
+     "risk_longrun": 0.14310816252627304,
+     "cert_rate": 0.5,
+     "hit": 0.8333333333333334
+    },
+    "Building_6": {
+     "risk_longrun": 0.05060868220806108,
+     "cert_rate": 1.0,
+     "hit": 0.9333333333333333
+    }
+   },
+   "0.3": {
+    "Building_1": {
+     "risk_longrun": 0.07355503795721187,
+     "cert_rate": 0.8333333333333334,
+     "hit": 1.0
+    },
+    "Building_2": {
+     "risk_longrun": 0.0932342749606177,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "Building_3": {
+     "risk_longrun": 0.16094902873430073,
+     "cert_rate": 0.8333333333333334,
+     "hit": 0.8333333333333334
+    },
+    "Building_4": {
+     "risk_longrun": 0.10143591674933616,
+     "cert_rate": 0.8333333333333334,
+     "hit": 1.0
+    },
+    "Building_5": {
+     "risk_longrun": 0.1863149121724829,
+     "cert_rate": 0.6666666666666666,
+     "hit": 0.6666666666666666
+    },
+    "Building_6": {
+     "risk_longrun": 0.2107307310275889,
+     "cert_rate": 1.0,
+     "hit": 0.8333333333333334
+    }
+   }
+  },
+  "M|ideal": {
+   "0.2": {
+    "Building_1": {
+     "risk_longrun": 0.022903726708074532,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "Building_2": {
+     "risk_longrun": 0.05826638962736879,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "Building_3": {
+     "risk_longrun": 0.05946778711484594,
+     "cert_rate": 0.8333333333333334,
+     "hit": 1.0
+    },
+    "Building_4": {
+     "risk_longrun": 0.06879195683543511,
+     "cert_rate": 0.8333333333333334,
+     "hit": 0.8333333333333334
+    },
+    "Building_5": {
+     "risk_longrun": 0.052568668581086136,
+     "cert_rate": 0.8333333333333334,
+     "hit": 0.8333333333333334
+    },
+    "Building_6": {
+     "risk_longrun": 0.08377519650811577,
+     "cert_rate": 1.0,
+     "hit": 0.85
+    }
+   },
+   "0.3": {
+    "Building_1": {
+     "risk_longrun": 0.014186507936507936,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "Building_2": {
+     "risk_longrun": 0.11473259892788573,
+     "cert_rate": 1.0,
+     "hit": 0.9333333333333333
+    },
+    "Building_3": {
+     "risk_longrun": 0.09160497532346272,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "Building_4": {
+     "risk_longrun": 0.07605990024468287,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "Building_5": {
+     "risk_longrun": 0.060510459818071884,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "Building_6": {
+     "risk_longrun": 0.17491119416585255,
+     "cert_rate": 1.0,
+     "hit": 0.8333333333333334
+    }
+   }
+  },
+  "T|chronos": {
+   "0.2": {
+    "resstock-amy2018-2021-release-1-112223": {
+     "risk_longrun": 0.07204106280193238,
+     "cert_rate": 1.0,
+     "hit": 0.8666666666666667
+    },
+    "resstock-amy2018-2021-release-1-133435": {
+     "risk_longrun": 0.040392682714111276,
+     "cert_rate": 1.0,
+     "hit": 0.9666666666666667
+    },
+    "resstock-amy2018-2021-release-1-166568": {
+     "risk_longrun": 0.07212301587301588,
+     "cert_rate": 1.0,
+     "hit": 0.7833333333333333
+    },
+    "resstock-amy2018-2021-release-1-216680": {
+     "risk_longrun": 0.1466453896816568,
+     "cert_rate": 1.0,
+     "hit": 0.65
+    },
+    "resstock-amy2018-2021-release-1-224341": {
+     "risk_longrun": 0.07908448952703612,
+     "cert_rate": 1.0,
+     "hit": 0.8333333333333334
+    },
+    "resstock-amy2018-2021-release-1-237652": {
+     "risk_longrun": 0.12521949776836513,
+     "cert_rate": 0.9833333333333333,
+     "hit": 0.8
+    },
+    "resstock-amy2018-2021-release-1-243797": {
+     "risk_longrun": 0.11265936859222342,
+     "cert_rate": 0.9833333333333333,
+     "hit": 0.8
+    },
+    "resstock-amy2018-2021-release-1-280890": {
+     "risk_longrun": 0.1000658027409008,
+     "cert_rate": 1.0,
+     "hit": 0.85
+    },
+    "resstock-amy2018-2021-release-1-290742": {
+     "risk_longrun": 0.06906055900621118,
+     "cert_rate": 1.0,
+     "hit": 0.9
+    },
+    "resstock-amy2018-2021-release-1-294190": {
+     "risk_longrun": 0.019220255018309935,
+     "cert_rate": 1.0,
+     "hit": 0.9833333333333333
+    },
+    "resstock-amy2018-2021-release-1-297989": {
+     "risk_longrun": 0.025782148608235564,
+     "cert_rate": 1.0,
+     "hit": 0.9833333333333333
+    },
+    "resstock-amy2018-2021-release-1-346066": {
+     "risk_longrun": 0.04222739820565908,
+     "cert_rate": 1.0,
+     "hit": 0.95
+    },
+    "resstock-amy2018-2021-release-1-400973": {
+     "risk_longrun": 0.12998619737750175,
+     "cert_rate": 0.8333333333333334,
+     "hit": 0.7833333333333333
+    },
+    "resstock-amy2018-2021-release-1-412815": {
+     "risk_longrun": 0.09222818028350882,
+     "cert_rate": 1.0,
+     "hit": 0.8666666666666667
+    },
+    "resstock-amy2018-2021-release-1-449318": {
+     "risk_longrun": 0.10175731864412084,
+     "cert_rate": 1.0,
+     "hit": 0.8
+    },
+    "resstock-amy2018-2021-release-1-486996": {
+     "risk_longrun": 0.04862683276189468,
+     "cert_rate": 1.0,
+     "hit": 0.95
+    },
+    "resstock-amy2018-2021-release-1-512927": {
+     "risk_longrun": 0.15908061566743517,
+     "cert_rate": 0.8333333333333334,
+     "hit": 0.7666666666666667
+    },
+    "resstock-amy2018-2021-release-1-85296": {
+     "risk_longrun": 0.09839920986192596,
+     "cert_rate": 1.0,
+     "hit": 0.8166666666666667
+    },
+    "resstock-amy2018-2021-release-1-94184": {
+     "risk_longrun": 0.12176440729060288,
+     "cert_rate": 0.8333333333333334,
+     "hit": 0.6666666666666666
+    },
+    "resstock-amy2018-2021-release-1-97045": {
+     "risk_longrun": 0.1307585491972931,
+     "cert_rate": 1.0,
+     "hit": 0.7
+    }
+   },
+   "0.3": {
+    "resstock-amy2018-2021-release-1-112223": {
+     "risk_longrun": 0.17214575883054142,
+     "cert_rate": 1.0,
+     "hit": 0.8333333333333334
+    },
+    "resstock-amy2018-2021-release-1-133435": {
+     "risk_longrun": 0.12856924786436064,
+     "cert_rate": 1.0,
+     "hit": 0.75
+    },
+    "resstock-amy2018-2021-release-1-166568": {
+     "risk_longrun": 0.11472567287784681,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-216680": {
+     "risk_longrun": 0.22794839024024122,
+     "cert_rate": 1.0,
+     "hit": 0.65
+    },
+    "resstock-amy2018-2021-release-1-224341": {
+     "risk_longrun": 0.13559760201840948,
+     "cert_rate": 1.0,
+     "hit": 0.8333333333333334
+    },
+    "resstock-amy2018-2021-release-1-237652": {
+     "risk_longrun": 0.25070833741252996,
+     "cert_rate": 1.0,
+     "hit": 0.65
+    },
+    "resstock-amy2018-2021-release-1-243797": {
+     "risk_longrun": 0.2248188817976859,
+     "cert_rate": 1.0,
+     "hit": 0.6666666666666666
+    },
+    "resstock-amy2018-2021-release-1-280890": {
+     "risk_longrun": 0.20041942632731863,
+     "cert_rate": 1.0,
+     "hit": 0.6833333333333333
+    },
+    "resstock-amy2018-2021-release-1-290742": {
+     "risk_longrun": 0.12855848861283645,
+     "cert_rate": 1.0,
+     "hit": 0.95
+    },
+    "resstock-amy2018-2021-release-1-294190": {
+     "risk_longrun": 0.0725655748396023,
+     "cert_rate": 1.0,
+     "hit": 0.9833333333333333
+    },
+    "resstock-amy2018-2021-release-1-297989": {
+     "risk_longrun": 0.10810451944686988,
+     "cert_rate": 1.0,
+     "hit": 0.95
+    },
+    "resstock-amy2018-2021-release-1-346066": {
+     "risk_longrun": 0.15242839889579018,
+     "cert_rate": 1.0,
+     "hit": 0.8666666666666667
+    },
+    "resstock-amy2018-2021-release-1-400973": {
+     "risk_longrun": 0.1665631469979296,
+     "cert_rate": 0.8333333333333334,
+     "hit": 0.7333333333333333
+    },
+    "resstock-amy2018-2021-release-1-412815": {
+     "risk_longrun": 0.1593532074665615,
+     "cert_rate": 1.0,
+     "hit": 0.8833333333333333
+    },
+    "resstock-amy2018-2021-release-1-449318": {
+     "risk_longrun": 0.21238769517353204,
+     "cert_rate": 1.0,
+     "hit": 0.6833333333333333
+    },
+    "resstock-amy2018-2021-release-1-486996": {
+     "risk_longrun": 0.1568943233961478,
+     "cert_rate": 1.0,
+     "hit": 0.7666666666666667
+    },
+    "resstock-amy2018-2021-release-1-512927": {
+     "risk_longrun": 0.2227279855727974,
+     "cert_rate": 1.0,
+     "hit": 0.7833333333333333
+    },
+    "resstock-amy2018-2021-release-1-85296": {
+     "risk_longrun": 0.18106503235670066,
+     "cert_rate": 1.0,
+     "hit": 0.75
+    },
+    "resstock-amy2018-2021-release-1-94184": {
+     "risk_longrun": 0.21042055298148699,
+     "cert_rate": 0.8333333333333334,
+     "hit": 0.6666666666666666
+    },
+    "resstock-amy2018-2021-release-1-97045": {
+     "risk_longrun": 0.24264987488330372,
+     "cert_rate": 1.0,
+     "hit": 0.6333333333333333
+    }
+   }
+  },
+  "T|est": {
+   "0.2": {
+    "resstock-amy2018-2021-release-1-112223": {
+     "risk_longrun": 0.053598484848484854,
+     "cert_rate": 1.0,
+     "hit": 0.95
+    },
+    "resstock-amy2018-2021-release-1-133435": {
+     "risk_longrun": 0.08477174270517925,
+     "cert_rate": 0.6666666666666666,
+     "hit": 0.8333333333333334
+    },
+    "resstock-amy2018-2021-release-1-166568": {
+     "risk_longrun": 0.03689182194616978,
+     "cert_rate": 1.0,
+     "hit": 0.9666666666666667
+    },
+    "resstock-amy2018-2021-release-1-216680": {
+     "risk_longrun": 0.1218165735193599,
+     "cert_rate": 1.0,
+     "hit": 0.75
+    },
+    "resstock-amy2018-2021-release-1-224341": {
+     "risk_longrun": 0.32849602950534623,
+     "cert_rate": 0.0,
+     "hit": 0.0
+    },
+    "resstock-amy2018-2021-release-1-237652": {
+     "risk_longrun": 0.13407270617445993,
+     "cert_rate": 0.6666666666666666,
+     "hit": 0.75
+    },
+    "resstock-amy2018-2021-release-1-243797": {
+     "risk_longrun": 0.10408385901340635,
+     "cert_rate": 1.0,
+     "hit": 0.8333333333333334
+    },
+    "resstock-amy2018-2021-release-1-280890": {
+     "risk_longrun": 0.08560436269004765,
+     "cert_rate": 1.0,
+     "hit": 0.8333333333333334
+    },
+    "resstock-amy2018-2021-release-1-290742": {
+     "risk_longrun": 0.04213681849551414,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-294190": {
+     "risk_longrun": 0.023438981653267365,
+     "cert_rate": 0.8333333333333334,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-297989": {
+     "risk_longrun": 0.06504333131907503,
+     "cert_rate": 1.0,
+     "hit": 0.8333333333333334
+    },
+    "resstock-amy2018-2021-release-1-346066": {
+     "risk_longrun": 0.0461352657004831,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-400973": {
+     "risk_longrun": 0.30193236714975846,
+     "cert_rate": 0.0,
+     "hit": 0.3333333333333333
+    },
+    "resstock-amy2018-2021-release-1-412815": {
+     "risk_longrun": 0.09336626747872251,
+     "cert_rate": 1.0,
+     "hit": 0.85
+    },
+    "resstock-amy2018-2021-release-1-449318": {
+     "risk_longrun": 0.07254990055102549,
+     "cert_rate": 1.0,
+     "hit": 0.9333333333333333
+    },
+    "resstock-amy2018-2021-release-1-486996": {
+     "risk_longrun": 0.05683765040797327,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-512927": {
+     "risk_longrun": 0.5583873536239264,
+     "cert_rate": 0.3333333333333333,
+     "hit": 0.16666666666666666
+    },
+    "resstock-amy2018-2021-release-1-85296": {
+     "risk_longrun": 0.10295390168526093,
+     "cert_rate": 1.0,
+     "hit": 0.8666666666666667
+    },
+    "resstock-amy2018-2021-release-1-94184": {
+     "risk_longrun": 0.0828307259616511,
+     "cert_rate": 0.8333333333333334,
+     "hit": 0.8333333333333334
+    },
+    "resstock-amy2018-2021-release-1-97045": {
+     "risk_longrun": 0.1447655722483617,
+     "cert_rate": 0.8333333333333334,
+     "hit": 0.7666666666666667
+    }
+   },
+   "0.3": {
+    "resstock-amy2018-2021-release-1-112223": {
+     "risk_longrun": 0.15120969006838572,
+     "cert_rate": 1.0,
+     "hit": 0.9833333333333333
+    },
+    "resstock-amy2018-2021-release-1-133435": {
+     "risk_longrun": 0.12582490250833905,
+     "cert_rate": 0.8333333333333334,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-166568": {
+     "risk_longrun": 0.08853088336783989,
+     "cert_rate": 1.0,
+     "hit": 0.9333333333333333
+    },
+    "resstock-amy2018-2021-release-1-216680": {
+     "risk_longrun": 0.23452726236284394,
+     "cert_rate": 1.0,
+     "hit": 0.6
+    },
+    "resstock-amy2018-2021-release-1-224341": {
+     "risk_longrun": 0.32849602950534623,
+     "cert_rate": 0.0,
+     "hit": 0.3333333333333333
+    },
+    "resstock-amy2018-2021-release-1-237652": {
+     "risk_longrun": 0.17048556905448572,
+     "cert_rate": 1.0,
+     "hit": 0.8166666666666667
+    },
+    "resstock-amy2018-2021-release-1-243797": {
+     "risk_longrun": 0.2068956617908241,
+     "cert_rate": 1.0,
+     "hit": 0.7
+    },
+    "resstock-amy2018-2021-release-1-280890": {
+     "risk_longrun": 0.17669634852344263,
+     "cert_rate": 1.0,
+     "hit": 0.7666666666666667
+    },
+    "resstock-amy2018-2021-release-1-290742": {
+     "risk_longrun": 0.10341183574879226,
+     "cert_rate": 1.0,
+     "hit": 0.9666666666666667
+    },
+    "resstock-amy2018-2021-release-1-294190": {
+     "risk_longrun": 0.05696220010783593,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-297989": {
+     "risk_longrun": 0.07797950315276238,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-346066": {
+     "risk_longrun": 0.09510006901311249,
+     "cert_rate": 1.0,
+     "hit": 0.95
+    },
+    "resstock-amy2018-2021-release-1-400973": {
+     "risk_longrun": 0.33099982746721873,
+     "cert_rate": 0.5,
+     "hit": 0.3333333333333333
+    },
+    "resstock-amy2018-2021-release-1-412815": {
+     "risk_longrun": 0.16201693199527462,
+     "cert_rate": 1.0,
+     "hit": 0.8833333333333333
+    },
+    "resstock-amy2018-2021-release-1-449318": {
+     "risk_longrun": 0.18521863983903433,
+     "cert_rate": 1.0,
+     "hit": 0.8833333333333333
+    },
+    "resstock-amy2018-2021-release-1-486996": {
+     "risk_longrun": 0.15343751167501718,
+     "cert_rate": 1.0,
+     "hit": 0.8166666666666667
+    },
+    "resstock-amy2018-2021-release-1-512927": {
+     "risk_longrun": 0.5583873536239264,
+     "cert_rate": 0.3333333333333333,
+     "hit": 0.3333333333333333
+    },
+    "resstock-amy2018-2021-release-1-85296": {
+     "risk_longrun": 0.21834124992483644,
+     "cert_rate": 1.0,
+     "hit": 0.7
+    },
+    "resstock-amy2018-2021-release-1-94184": {
+     "risk_longrun": 0.0828307259616511,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-97045": {
+     "risk_longrun": 0.23202332984244609,
+     "cert_rate": 1.0,
+     "hit": 0.6333333333333333
+    }
+   }
+  },
+  "T|ideal": {
+   "0.2": {
+    "resstock-amy2018-2021-release-1-112223": {
+     "risk_longrun": 0.05343222598657381,
+     "cert_rate": 1.0,
+     "hit": 0.9666666666666667
+    },
+    "resstock-amy2018-2021-release-1-133435": {
+     "risk_longrun": 0.03273591487877202,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-166568": {
+     "risk_longrun": 0.041498447204968945,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-216680": {
+     "risk_longrun": 0.09249313704339138,
+     "cert_rate": 1.0,
+     "hit": 0.85
+    },
+    "resstock-amy2018-2021-release-1-224341": {
+     "risk_longrun": 0.05377337034945731,
+     "cert_rate": 1.0,
+     "hit": 0.9666666666666667
+    },
+    "resstock-amy2018-2021-release-1-237652": {
+     "risk_longrun": 0.1263215786973551,
+     "cert_rate": 0.9833333333333333,
+     "hit": 0.7666666666666667
+    },
+    "resstock-amy2018-2021-release-1-243797": {
+     "risk_longrun": 0.10625857444311429,
+     "cert_rate": 1.0,
+     "hit": 0.7666666666666667
+    },
+    "resstock-amy2018-2021-release-1-280890": {
+     "risk_longrun": 0.08622940089482883,
+     "cert_rate": 1.0,
+     "hit": 0.8666666666666667
+    },
+    "resstock-amy2018-2021-release-1-290742": {
+     "risk_longrun": 0.04912439613526569,
+     "cert_rate": 1.0,
+     "hit": 0.9666666666666667
+    },
+    "resstock-amy2018-2021-release-1-294190": {
+     "risk_longrun": 0.011921646649090258,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-297989": {
+     "risk_longrun": 0.005966923001084492,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-346066": {
+     "risk_longrun": 0.045130262249827455,
+     "cert_rate": 1.0,
+     "hit": 0.95
+    },
+    "resstock-amy2018-2021-release-1-400973": {
+     "risk_longrun": 0.13951863354037267,
+     "cert_rate": 0.8333333333333334,
+     "hit": 0.8166666666666667
+    },
+    "resstock-amy2018-2021-release-1-412815": {
+     "risk_longrun": 0.09092908548899069,
+     "cert_rate": 1.0,
+     "hit": 0.8333333333333334
+    },
+    "resstock-amy2018-2021-release-1-449318": {
+     "risk_longrun": 0.06907464150628004,
+     "cert_rate": 1.0,
+     "hit": 0.9833333333333333
+    },
+    "resstock-amy2018-2021-release-1-486996": {
+     "risk_longrun": 0.05999484593248415,
+     "cert_rate": 1.0,
+     "hit": 0.9333333333333333
+    },
+    "resstock-amy2018-2021-release-1-512927": {
+     "risk_longrun": 0.11690276901274345,
+     "cert_rate": 0.8333333333333334,
+     "hit": 0.8333333333333334
+    },
+    "resstock-amy2018-2021-release-1-85296": {
+     "risk_longrun": 0.08688842476985709,
+     "cert_rate": 1.0,
+     "hit": 0.8333333333333334
+    },
+    "resstock-amy2018-2021-release-1-94184": {
+     "risk_longrun": 0.019205622752533506,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-97045": {
+     "risk_longrun": 0.12634298103499397,
+     "cert_rate": 1.0,
+     "hit": 0.7
+    }
+   },
+   "0.3": {
+    "resstock-amy2018-2021-release-1-112223": {
+     "risk_longrun": 0.1619761277369973,
+     "cert_rate": 1.0,
+     "hit": 0.9
+    },
+    "resstock-amy2018-2021-release-1-133435": {
+     "risk_longrun": 0.060135862037122546,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-166568": {
+     "risk_longrun": 0.13124137336093858,
+     "cert_rate": 1.0,
+     "hit": 0.85
+    },
+    "resstock-amy2018-2021-release-1-216680": {
+     "risk_longrun": 0.2049391197304178,
+     "cert_rate": 1.0,
+     "hit": 0.7
+    },
+    "resstock-amy2018-2021-release-1-224341": {
+     "risk_longrun": 0.11473273103707887,
+     "cert_rate": 1.0,
+     "hit": 0.8666666666666667
+    },
+    "resstock-amy2018-2021-release-1-237652": {
+     "risk_longrun": 0.24842931578225697,
+     "cert_rate": 1.0,
+     "hit": 0.6
+    },
+    "resstock-amy2018-2021-release-1-243797": {
+     "risk_longrun": 0.2261951285264123,
+     "cert_rate": 1.0,
+     "hit": 0.6833333333333333
+    },
+    "resstock-amy2018-2021-release-1-280890": {
+     "risk_longrun": 0.20165475832343605,
+     "cert_rate": 1.0,
+     "hit": 0.7333333333333333
+    },
+    "resstock-amy2018-2021-release-1-290742": {
+     "risk_longrun": 0.108561939268461,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-294190": {
+     "risk_longrun": 0.07930150640104872,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-297989": {
+     "risk_longrun": 0.05087178053039398,
+     "cert_rate": 1.0,
+     "hit": 0.9833333333333333
+    },
+    "resstock-amy2018-2021-release-1-346066": {
+     "risk_longrun": 0.1420462387853692,
+     "cert_rate": 1.0,
+     "hit": 0.8833333333333333
+    },
+    "resstock-amy2018-2021-release-1-400973": {
+     "risk_longrun": 0.17189872325741892,
+     "cert_rate": 0.8333333333333334,
+     "hit": 0.7666666666666667
+    },
+    "resstock-amy2018-2021-release-1-412815": {
+     "risk_longrun": 0.15974933667848018,
+     "cert_rate": 1.0,
+     "hit": 0.8833333333333333
+    },
+    "resstock-amy2018-2021-release-1-449318": {
+     "risk_longrun": 0.22294792090494978,
+     "cert_rate": 1.0,
+     "hit": 0.7
+    },
+    "resstock-amy2018-2021-release-1-486996": {
+     "risk_longrun": 0.12824755785641456,
+     "cert_rate": 1.0,
+     "hit": 0.9166666666666666
+    },
+    "resstock-amy2018-2021-release-1-512927": {
+     "risk_longrun": 0.16469522042457738,
+     "cert_rate": 1.0,
+     "hit": 0.8166666666666667
+    },
+    "resstock-amy2018-2021-release-1-85296": {
+     "risk_longrun": 0.11360337619665205,
+     "cert_rate": 1.0,
+     "hit": 0.9166666666666666
+    },
+    "resstock-amy2018-2021-release-1-94184": {
+     "risk_longrun": 0.10958811089116072,
+     "cert_rate": 1.0,
+     "hit": 1.0
+    },
+    "resstock-amy2018-2021-release-1-97045": {
+     "risk_longrun": 0.24432028952287402,
+     "cert_rate": 1.0,
+     "hit": 0.6166666666666667
+    }
+   }
+  }
+ }
+}

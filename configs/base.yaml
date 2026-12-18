@@ -1,0 +1,29 @@
+# Base experiment config. Overridden per-run by CLI flags / Slurm array index.
+env:
+  schema: citylearn_challenge_2023_phase_1   # confirmed against installed CityLearn at setup
+  central_agent: false                        # decentralized MARL
+  simulation_horizon: null                    # full episode (annual hourly)
+
+agent:
+  algo: sac            # {rbc, sac, lagrangian, shielding, comfort_first, ours}
+  hidden: [256, 256]
+  lr: 3.0e-4
+  gamma: 0.99
+  tau: 5.0e-3
+  batch_size: 256
+  train_episodes: 200
+  warmup_steps: 8760
+
+conformal:
+  enabled: false        # true only for algo=ours
+  alpha: 0.1            # target comfort-violation rate
+  lambda_grid: 51       # points in [0,1]
+  calibration: seasonal_block   # {iid, seasonal_block, aci}
+  per_building: false           # marginal (false) vs conditional (true)
+  B: 1.0
+
+eval:
+  seeds: [0, 1, 2, 3, 4]
+  kpis: [cost, carbon_emissions, discomfort_proportion, ramping, daily_peak, all_time_peak]
+
+output_dir: results

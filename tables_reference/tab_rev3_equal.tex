@@ -1,0 +1,19 @@
+\begin{tabular}{llcccccl}
+\toprule
+ & Family & Cert. & Hit & $\hat R_{\mathrm{dep}}$ & Worst & Cost & Cost $-$ scaled anchor [95\% CI]\\
+\midrule
+M & Scaled anchor (no learning) & \rthreeMScaledCert\% & \rthreeMScaledHit\% & \rthreeMScaledRisk & \rthreeMScaledWorst & \rthreeMScaledCost & --\\
+ & Blend, grid SAC (Letter) & \rthreeMGridCert\% & \rthreeMGridHit\% & \rthreeMGridRisk & \rthreeMGridWorst & \rthreeMGridCost & $\rthreeMGridPairCost$ [$\rthreeMGridPairCostLo$, $\rthreeMGridPairCostHi$]\\
+ & Blend, grid SAC, equal conditions & \rthreeMEqGridCert\% & \rthreeMEqGridHit\% & \rthreeMEqGridRisk & \rthreeMEqGridWorst & \rthreeMEqGridCost & $\rthreeMEqGridPairCost$ [$\rthreeMEqGridPairCostLo$, $\rthreeMEqGridPairCostHi$]\\
+ & Blend, cost SAC, equal conditions & \rthreeMEqCostCert\% & \rthreeMEqCostHit\% & \rthreeMEqCostRisk & \rthreeMEqCostWorst & \rthreeMEqCostCost & $\rthreeMEqCostPairCost$ [$\rthreeMEqCostPairCostLo$, $\rthreeMEqCostPairCostHi$]\\
+ & Lagrangian SAC family, equal conditions & \rthreeMEqLagrCert\% & \rthreeMEqLagrHit\% & \rthreeMEqLagrRisk & \rthreeMEqLagrWorst & \rthreeMEqLagrCost & $\rthreeMEqLagrPairCost$ [$\rthreeMEqLagrPairCostLo$, $\rthreeMEqLagrPairCostHi$]\\
+ & MPC family, day-ahead forecasts (Section~\ref{sec:rev2-mpc}) & \rvMpcVFcNbMDistTwentyCert\% & \rvMpcVFcNbMDistTwentyHit\% & \rvMpcVFcNbMDistTwentyRisk & \rvMpcVFcNbMDistTwentyWorst & \rvMpcVFcNbMDistTwentyCost & --\\
+\midrule
+T & Scaled anchor (no learning) & \rthreeTScaledCert\% & \rthreeTScaledHit\% & \rthreeTScaledRisk & \rthreeTScaledWorst & \rthreeTScaledCost & --\\
+ & Blend, grid SAC (Letter) & \rthreeTGridCert\% & \rthreeTGridHit\% & \rthreeTGridRisk & \rthreeTGridWorst & \rthreeTGridCost & $\rthreeTGridPairCost$ [$\rthreeTGridPairCostLo$, $\rthreeTGridPairCostHi$]\\
+ & Blend, grid SAC, equal conditions & \rthreeTEqGridCert\% & \rthreeTEqGridHit\% & \rthreeTEqGridRisk & \rthreeTEqGridWorst & \rthreeTEqGridCost & $\rthreeTEqGridPairCost$ [$\rthreeTEqGridPairCostLo$, $\rthreeTEqGridPairCostHi$]\\
+ & Blend, cost SAC, equal conditions & \rthreeTEqCostCert\% & \rthreeTEqCostHit\% & \rthreeTEqCostRisk & \rthreeTEqCostWorst & \rthreeTEqCostCost & $\rthreeTEqCostPairCost$ [$\rthreeTEqCostPairCostLo$, $\rthreeTEqCostPairCostHi$]\\
+ & Lagrangian SAC family, equal conditions & \rthreeTEqLagrCert\% & \rthreeTEqLagrHit\% & \rthreeTEqLagrRisk & \rthreeTEqLagrWorst & \rthreeTEqLagrCost & $\rthreeTEqLagrPairCost$ [$\rthreeTEqLagrPairCostLo$, $\rthreeTEqLagrPairCostHi$]\\
+ & MPC family, day-ahead forecasts (Section~\ref{sec:rev2-mpc}) & \rvMpcVFcNbTDistTwentyCert\% & \rvMpcVFcNbTDistTwentyHit\% & \rvMpcVFcNbTDistTwentyRisk & \rvMpcVFcNbTDistTwentyWorst & \rvMpcVFcNbTDistTwentyCost & --\\
+\bottomrule
+\end{tabular}

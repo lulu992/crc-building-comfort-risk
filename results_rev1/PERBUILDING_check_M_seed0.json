@@ -1,0 +1,191 @@
+{
+ "setting": "M",
+ "seed": 0,
+ "b0": "Building_1",
+ "n_buildings": 6,
+ "anchor_gain": 1.0,
+ "anchor_gain_est": 1.0,
+ "model": {
+  "path": "rev1/models/M_seed0_grid.pkl",
+  "mtime": "Wed Nov 18 10:10:09 2026",
+  "meta": {
+   "setting": "M",
+   "seed": 0,
+   "kind": "grid",
+   "train_episodes": 25,
+   "train_period": [
+    "citylearn_challenge_2023_phase_3_1",
+    0,
+    720
+   ],
+   "reward": "SolarPenaltyReward",
+   "train_seconds": 3891.7156364917755,
+   "git_commit": "b206e7a037d1db70584e1f7cd8897e4daf58c691"
+  }
+ },
+ "git_commit": "406b30665b87ed992300c927530c741c84557330",
+ "configs": {
+  "A": {
+   "lambda": {
+    "Building_1": 0.5,
+    "Building_2": 0.5,
+    "Building_3": 0.5,
+    "Building_4": 0.5,
+    "Building_5": 0.5,
+    "Building_6": 0.5
+   },
+   "anchor": "ideal",
+   "seconds": 62.64207482337952
+  },
+  "B": {
+   "lambda": {
+    "Building_1": 0.5,
+    "Building_2": 0.0,
+    "Building_3": 0.0,
+    "Building_4": 0.0,
+    "Building_5": 0.0,
+    "Building_6": 0.0
+   },
+   "anchor": "ideal",
+   "seconds": 67.3018946647644
+  },
+  "C": {
+   "lambda": {
+    "Building_1": 1.0,
+    "Building_2": 0.0,
+    "Building_3": 0.0,
+    "Building_4": 0.0,
+    "Building_5": 0.0,
+    "Building_6": 0.0
+   },
+   "anchor": "ideal",
+   "seconds": 67.61696195602417
+  },
+  "D": {
+   "lambda": {
+    "Building_1": 0.0,
+    "Building_2": 1.0,
+    "Building_3": 1.0,
+    "Building_4": 1.0,
+    "Building_5": 1.0,
+    "Building_6": 1.0
+   },
+   "anchor": "ideal",
+   "seconds": 67.46338152885437
+  },
+  "E": {
+   "lambda": {
+    "Building_1": 0.5,
+    "Building_2": 0.0,
+    "Building_3": 0.0,
+    "Building_4": 0.0,
+    "Building_5": 0.0,
+    "Building_6": 0.0
+   },
+   "anchor": "est",
+   "seconds": 65.06029224395752
+  }
+ },
+ "checks": {
+  "A_all_vs_cf_lam5": {
+   "equal": false,
+   "first_difference": {
+    "building": "Building_1",
+    "field": "cost",
+    "n_days_differ": 50,
+    "first_day": 1
+   },
+   "n_buildings": 6
+  },
+  "B_b0_vs_A_b0": {
+   "equal": true,
+   "first_difference": null,
+   "n_buildings": 1,
+   "max_abs_hourly_diff": {
+    "T": 0.0,
+    "net": 0.0
+   }
+  },
+  "B_b0_vs_cf_lam5_b0": {
+   "equal": false,
+   "first_difference": {
+    "building": "Building_1",
+    "field": "cost",
+    "n_days_differ": 50,
+    "first_day": 1
+   },
+   "n_buildings": 1
+  },
+  "B_others_vs_cf_lam0_others": {
+   "equal": false,
+   "first_difference": {
+    "building": "Building_2",
+    "field": "cost",
+    "n_days_differ": 49,
+    "first_day": 0
+   },
+   "n_buildings": 5
+  },
+  "C_others_vs_B_others (b0 at 1.0 vs 0.5)": {
+   "equal": true,
+   "first_difference": null,
+   "n_buildings": 5,
+   "max_abs_hourly_diff": {
+    "T": 0.0,
+    "net": 0.0
+   }
+  },
+  "C_b0_vs_cf_lam10_b0": {
+   "equal": true,
+   "first_difference": null,
+   "n_buildings": 1
+  },
+  "D_b0_vs_cf_lam0_b0": {
+   "equal": false,
+   "first_difference": {
+    "building": "Building_1",
+    "field": "cost",
+    "n_days_differ": 51,
+    "first_day": 1
+   },
+   "n_buildings": 1
+  },
+  "D_others_vs_cf_lam10_others": {
+   "equal": true,
+   "first_difference": null,
+   "n_buildings": 5
+  },
+  "E_b0_vs_cf_est_lam5_b0": {
+   "equal": false,
+   "first_difference": {
+    "building": "Building_1",
+    "field": "cost",
+    "n_days_differ": 52,
+    "first_day": 1
+   },
+   "n_buildings": 1
+  },
+  "E_others_vs_cf_est_lam0_others": {
+   "equal": false,
+   "first_difference": {
+    "building": "Building_2",
+    "field": "cost",
+    "n_days_differ": 49,
+    "first_day": 0
+   },
+   "n_buildings": 5
+  },
+  "contrast_B_all_vs_A_all (expected to differ)": {
+   "equal": false,
+   "first_difference": {
+    "building": "Building_2",
+    "field": "viol_occ",
+    "n_days_differ": 57,
+    "first_day": 0
+   },
+   "n_buildings": 6
+  }
+ },
+ "independent": false,
+ "wall_seconds": 330.0867884159088
+}

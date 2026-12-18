@@ -1,0 +1,126 @@
+{
+ "setting": "T",
+ "seed": 0,
+ "model": {
+  "path": "rev1/models/T_seed0_grid.pkl",
+  "mtime": "Wed Nov 18 13:47:18 2026",
+  "meta": {
+   "setting": "T",
+   "seed": 0,
+   "kind": "grid",
+   "train_episodes": 25,
+   "train_period": [
+    3624,
+    4344
+   ],
+   "reward": "SolarPenaltyReward",
+   "train_seconds": 11228.59238409996,
+   "git_commit": "c03f853764b46150931c7012153274ae0235d89f"
+  }
+ },
+ "P1_vs_cf_lam5": {
+  "occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "viol_occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "cost": {
+   "equal": false,
+   "max_abs": 2.3245811462402344e-06,
+   "max_rel": 6.363766826419039e-07
+  },
+  "cost_ref": {
+   "equal": false,
+   "max_abs": 2.130866050720215e-06,
+   "max_rel": 7.587657000449207e-08
+  },
+  "week_cost_ratio_max_abs": 2.4360208294993413e-09
+ },
+ "P4_vs_cf_lam5": {
+  "occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "viol_occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "cost": {
+   "equal": false,
+   "max_abs": 2.3245811462402344e-06,
+   "max_rel": 6.363766826419039e-07
+  },
+  "cost_ref": {
+   "equal": false,
+   "max_abs": 2.130866050720215e-06,
+   "max_rel": 7.587657000449207e-08
+  },
+  "week_cost_ratio_max_abs": 2.4360208294993413e-09
+ },
+ "Q_vs_P1": {
+  "occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "viol_occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "cost": {
+   "equal": true,
+   "max_abs": 0.0,
+   "max_rel": 0.0
+  },
+  "cost_ref": {
+   "equal": true,
+   "max_abs": 0.0,
+   "max_rel": 0.0
+  },
+  "week_cost_ratio_max_abs": 0.0
+ },
+ "P4_vs_P1": {
+  "occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "viol_occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "cost": {
+   "equal": true,
+   "max_abs": 0.0,
+   "max_rel": 0.0
+  },
+  "cost_ref": {
+   "equal": true,
+   "max_abs": 0.0,
+   "max_rel": 0.0
+  },
+  "week_cost_ratio_max_abs": 0.0
+ },
+ "Z1_vs_cf_lam0": {
+  "occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "viol_occ": {
+   "equal": true,
+   "max_abs": 0.0
+  },
+  "cost": {
+   "equal": false,
+   "max_abs": 3.159046173095703e-06,
+   "max_rel": 2.1277812368532518e-06
+  },
+  "cost_ref": {
+   "equal": false,
+   "max_abs": 1.6689300537109375e-06,
+   "max_rel": 6.361124179000182e-08
+  },
+  "week_cost_ratio_max_abs": 3.2484670509091984e-09
+ }
+}

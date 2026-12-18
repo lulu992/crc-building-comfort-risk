@@ -1,0 +1,15 @@
+\begin{tabular}{@{}lcrrrrrr@{}}
+\toprule
+ & Metered & \multicolumn{3}{c}{M} & \multicolumn{3}{c}{T}\\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Estimator & load & Pooled $R^2$ & Mean $R^2$ & Worst $R^2$ & Pooled $R^2$ & Mean $R^2$ & Worst $R^2$\\
+\midrule
+Ridge on weather, calendar, occupancy (used) & no & 0.881 & 0.830 & 0.786 & 0.836 & 0.770 & 0.467\\
+Ridge + load of previous days (day-ahead) & yes & 0.884 & 0.837 & 0.808 & 0.857 & 0.781 & 0.470\\
+TimesFM 2.5 + covariates (day-ahead) & yes & 0.895 & 0.857 & 0.831 & 0.885 & 0.809 & 0.497\\
+TimesFM 2.5, load history only (day-ahead) & yes & 0.617 & 0.575 & 0.433 & 0.754 & 0.636 & 0.374\\
+Chronos-2 + covariates (day-ahead) & yes & 0.929 & 0.887 & 0.846 & 0.939 & 0.871 & 0.560\\
+Chronos-2 + covariates, fine-tuned on June (day-ahead) & yes & 0.932 & 0.892 & 0.854 & 0.955 & 0.894 & 0.591\\
+Chronos-2, load history only (day-ahead) & yes & 0.671 & 0.625 & 0.443 & 0.747 & 0.626 & 0.376\\
+\bottomrule
+\end{tabular}

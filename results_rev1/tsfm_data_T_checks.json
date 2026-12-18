@@ -1,0 +1,17 @@
+{
+ "train_episode_start_row": 3624,
+ "eval_episode_start_row": 4320,
+ "eval_lead_in": 24,
+ "max_abs_dev_csv_vs_env": {
+  "load": 4.750976554390718e-07,
+  "outdoor_dry_bulb_temperature": 1.5258789076710855e-06,
+  "outdoor_relative_humidity": 3.8061523497390226e-06,
+  "direct_solar_irradiance": 0.0,
+  "diffuse_solar_irradiance": 0.0,
+  "occupant_count": 0.0,
+  "indoor_dry_bulb_temperature_cooling_set_point": 6.872558593329359e-07
+ },
+ "prep_r2_max_abs_dev": 0.0,
+ "prep_r2_mean": 0.77008533370416,
+ "june_rows_used_for_lag_models": 720
+}

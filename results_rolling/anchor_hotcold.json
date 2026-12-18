@@ -1,0 +1,106 @@
+{
+ "M": {
+  "gain": 1.0,
+  "calibration_July": {
+   "Building_1": {
+    "occupied": 730,
+    "too_cold": 119,
+    "too_hot": 1
+   },
+   "Building_2": {
+    "occupied": 509,
+    "too_cold": 0,
+    "too_hot": 0
+   },
+   "Building_3": {
+    "occupied": 630,
+    "too_cold": 14,
+    "too_hot": 5
+   },
+   "Building_4": {
+    "occupied": 716,
+    "too_cold": 216,
+    "too_hot": 0
+   },
+   "Building_5": {
+    "occupied": 585,
+    "too_cold": 0,
+    "too_hot": 3
+   },
+   "Building_6": {
+    "occupied": 712,
+    "too_cold": 1,
+    "too_hot": 0
+   }
+  },
+  "deployment_August": {
+   "Building_1": {
+    "occupied": 733,
+    "too_cold": 380,
+    "too_hot": 0
+   },
+   "Building_2": {
+    "occupied": 539,
+    "too_cold": 1,
+    "too_hot": 0
+   },
+   "Building_3": {
+    "occupied": 596,
+    "too_cold": 19,
+    "too_hot": 3
+   },
+   "Building_4": {
+    "occupied": 718,
+    "too_cold": 206,
+    "too_hot": 1
+   },
+   "Building_5": {
+    "occupied": 587,
+    "too_cold": 0,
+    "too_hot": 8
+   },
+   "Building_6": {
+    "occupied": 711,
+    "too_cold": 8,
+    "too_hot": 7
+   }
+  }
+ },
+ "X": {
+  "gain": 0.9,
+  "calibration_R2": {
+   "Building_1": {
+    "occupied": 1463,
+    "too_cold": 171,
+    "too_hot": 7
+   },
+   "Building_2": {
+    "occupied": 1048,
+    "too_cold": 0,
+    "too_hot": 8
+   },
+   "Building_3": {
+    "occupied": 1226,
+    "too_cold": 4,
+    "too_hot": 41
+   }
+  },
+  "deployment_R1": {
+   "Building_1": {
+    "occupied": 713,
+    "too_cold": 99,
+    "too_hot": 0
+   },
+   "Building_2": {
+    "occupied": 536,
+    "too_cold": 0,
+    "too_hot": 29
+   },
+   "Building_3": {
+    "occupied": 601,
+    "too_cold": 21,
+    "too_hot": 0
+   }
+  }
+ }
+}

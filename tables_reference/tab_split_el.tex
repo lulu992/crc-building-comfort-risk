@@ -1,0 +1,20 @@
+% Main-text Table 2: split-calibrated fallback, alpha = 0.20. Macros from tables/macros_split.tex
+% (experiments/make_tables_split.py); do not type numbers here.
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Counterfactual} & \multicolumn{4}{c}{Realised state}\\
+\cmidrule(lr){3-4}\cmidrule(l){5-8}
+ & & \multicolumn{2}{c}{Risk} & \multicolumn{2}{c}{Risk} & \multicolumn{2}{c}{Cost}\\
+Set. & Anchor load & CRC & Split & CRC & Split & CRC & Split\\
+\midrule
+M & ideal & \rvFbCfMIdealBaseTwentyRisk & \rvFbCfMIdealSplitTwentyRisk & \rvFbRsMIdealBaseTwentyRisk & \rvFbRsMIdealSplitTwentyRisk & \rvFbRsMIdealBaseTwentyCost & \rvFbRsMIdealSplitTwentyCost\\
+ & estimate & \rvFbCfMEstBaseTwentyRisk & \rvFbCfMEstSplitTwentyRisk & \rvFbRsMEstBaseTwentyRisk & \rvFbRsMEstSplitTwentyRisk & \rvFbRsMEstBaseTwentyCost & \rvFbRsMEstSplitTwentyCost\\
+ & est.\ $\times0.85$ & \rvFbCfMLowBaseTwentyRisk & \rvFbCfMLowSplitTwentyRisk & \rvFbRsMLowBaseTwentyRisk & \rvFbRsMLowSplitTwentyRisk & \rvFbRsMLowBaseTwentyCost & \rvFbRsMLowSplitTwentyCost\\
+ & est.\ $\times1.15$ & \rvFbCfMHighBaseTwentyRisk & \rvFbCfMHighSplitTwentyRisk & \rvFbRsMHighBaseTwentyRisk & \rvFbRsMHighSplitTwentyRisk & \rvFbRsMHighBaseTwentyCost & \rvFbRsMHighSplitTwentyCost\\
+\midrule
+T & ideal & \rvFbCfTIdealBaseTwentyRisk & \rvFbCfTIdealSplitTwentyRisk & \rvFbRsTIdealBaseTwentyRisk & \rvFbRsTIdealSplitTwentyRisk & \rvFbRsTIdealBaseTwentyCost & \rvFbRsTIdealSplitTwentyCost\\
+ & estimate & \rvFbCfTEstBaseTwentyRisk & \rvFbCfTEstSplitTwentyRisk & \rvFbRsTEstBaseTwentyRisk & \rvFbRsTEstSplitTwentyRisk & \rvFbRsTEstBaseTwentyCost & \rvFbRsTEstSplitTwentyCost\\
+ & est.\ $\times0.85$ & \rvFbCfTLowBaseTwentyRisk & \rvFbCfTLowSplitTwentyRisk & \rvFbRsTLowBaseTwentyRisk & \rvFbRsTLowSplitTwentyRisk & \rvFbRsTLowBaseTwentyCost & \rvFbRsTLowSplitTwentyCost\\
+ & est.\ $\times1.15$ & \rvFbCfTHighBaseTwentyRisk & \rvFbCfTHighSplitTwentyRisk & \rvFbRsTHighBaseTwentyRisk & \rvFbRsTHighSplitTwentyRisk & \rvFbRsTHighBaseTwentyCost & \rvFbRsTHighSplitTwentyCost\\
+\bottomrule
+\end{tabular}

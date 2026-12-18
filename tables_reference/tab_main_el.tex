@@ -1,0 +1,29 @@
+% Main-text Table 1 of the revised Letter: alpha = 0.20, both settings. Every number is a macro from
+% tables/macros_rev1.tex (experiments/make_tables_rev1.py) or tables/macros_r2_mpc.tex (experiments/make_tables_rev2_mpc.py);
+% do not type numbers here.
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{M (six buildings)} & \multicolumn{4}{c}{T (\resTNBldg{} houses)}\\
+\cmidrule(lr){3-6}\cmidrule(l){7-10}
+ & Controller and selection rule & Cert. & Hit & $\hat R_{\mathrm{dep}}$ & Cost & Cert. & Hit & $\hat R_{\mathrm{dep}}$ & Cost\\
+\midrule
+\multirow{3}{*}{\rotatebox{90}{\scriptsize fixed}}
+ & SAC alone ($\lambda=0$) & -- & -- & \rvFixGridSacMRisk & \rvFixGridSacMCost & -- & -- & \rvFixGridSacTRisk & \rvFixGridSacTCost\\
+ & Lagrangian SAC, $\tau=0.10$ & -- & -- & \rvFixLagrTenMRisk & \rvFixLagrTenMCost & -- & -- & \rvFixLagrTenTRisk & \rvFixLagrTenTCost\\
+ & Anchor ($\lambda=1$) & -- & -- & \rvFixAnchorMRisk & \rvFixAnchorMCost & -- & -- & \rvFixAnchorTRisk & \rvFixAnchorTCost\\
+\midrule
+\multirow{7}{*}{\rotatebox{90}{\scriptsize counterfactual}}
+ & Scaled anchor, CRC (no learning) & \rvOFCrcAncMTwentyCert\% & \rvOFCrcAncMTwentyHit\% & \rvOFCrcAncMTwentyRiskAll & \rvOFCrcAncMTwentyCostAll & \rvOFCrcAncTTwentyCert\% & \rvOFCrcAncTTwentyHit\% & \rvOFCrcAncTTwentyRiskAll & \rvOFCrcAncTTwentyCostAll\\
+ & SAC blend, plug-in & \rvOFPlugMTwentyCert\% & \rvOFPlugMTwentyHit\% & \rvOFPlugMTwentyRiskAll & \rvOFPlugMTwentyCostAll & \rvOFPlugTTwentyCert\% & \rvOFPlugTTwentyHit\% & \rvOFPlugTTwentyRiskAll & \rvOFPlugTTwentyCostAll\\
+ & SAC blend, CRC & \rvOFCrcMTwentyCert\% & \rvOFCrcMTwentyHit\% & \rvOFCrcMTwentyRiskAll & \rvOFCrcMTwentyCostAll & \rvOFCrcTTwentyCert\% & \rvOFCrcTTwentyHit\% & \rvOFCrcTTwentyRiskAll & \rvOFCrcTTwentyCostAll\\
+ & SAC blend, LTT ($\delta=0.1$) & \rvOFLttMTwentyCert\% & \rvOFLttMTwentyHit\% & \rvOFLttMTwentyRiskAll & \rvOFLttMTwentyCostAll & \rvOFLttTTwentyCert\% & \rvOFLttTTwentyHit\% & \rvOFLttTTwentyRiskAll & \rvOFLttTTwentyCostAll\\
+ & Cost-reward SAC blend, CRC & \rvCFCostMTwentyCert\% & \rvCFCostMTwentyHit\% & \rvCFCostMTwentyRiskAll & \rvCFCostMTwentyCostAll & \rvCFCostTTwentyCert\% & \rvCFCostTTwentyHit\% & \rvCFCostTTwentyRiskAll & \rvCFCostTTwentyCostAll\\
+ & Lagrangian family, CRC & \rvCFLagrRecalMTwentyCert\% & \rvCFLagrRecalMTwentyHit\% & \rvCFLagrRecalMTwentyRiskAll & \rvCFLagrRecalMTwentyCostAll & \rvCFLagrRecalTTwentyCert\% & \rvCFLagrRecalTTwentyHit\% & \rvCFLagrRecalTTwentyRiskAll & \rvCFLagrRecalTTwentyCostAll\\
+ & MPC family, day-ahead forecasts, CRC & \rvMpcVFcNbMDistTwentyCert\% & \rvMpcVFcNbMDistTwentyHit\% & \rvMpcVFcNbMDistTwentyRisk & \rvMpcVFcNbMDistTwentyCost & \rvMpcVFcNbTDistTwentyCert\% & \rvMpcVFcNbTDistTwentyHit\% & \rvMpcVFcNbTDistTwentyRisk & \rvMpcVFcNbTDistTwentyCost\\
+\midrule
+\multirow{3}{*}{\rotatebox{90}{\scriptsize realised}}
+ & SAC blend, CRC, exact twin & \rvRSExactIdealMTwentyCert\% & \rvRSExactIdealMTwentyHit\% & \rvRSExactIdealMTwentyRiskAll & \rvRSExactIdealMTwentyCostAll & \rvRSExactIdealTTwentyCert\% & \rvRSExactIdealTTwentyHit\% & \rvRSExactIdealTTwentyRiskAll & \rvRSExactIdealTTwentyCostAll\\
+ & SAC blend, CRC, ARX twin & \rvRSArxIdealMTwentyCert\% & \rvRSArxIdealMTwentyHit\% & \rvRSArxIdealMTwentyRiskAll & \rvRSArxIdealMTwentyCostAll & \rvRSArxIdealTTwentyCert\% & \rvRSArxIdealTTwentyHit\% & \rvRSArxIdealTTwentyRiskAll & \rvRSArxIdealTTwentyCostAll\\
+ & \quad exact twin, estimated load & \rvRSExactEstMTwentyCert\% & \rvRSExactEstMTwentyHit\% & \rvRSExactEstMTwentyRiskAll & \rvRSExactEstMTwentyCostAll & \rvRSExactEstTTwentyCert\% & \rvRSExactEstTTwentyHit\% & \rvRSExactEstTTwentyRiskAll & \rvRSExactEstTTwentyCostAll\\
+\bottomrule
+\end{tabular}

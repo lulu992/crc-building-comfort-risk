@@ -1,0 +1,45 @@
+=== T  seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]  fixed split {'cal': ['E', 0, 31], 'dep': ['E', 31, 62]}
+  reference comfort {'cal': 0.0, 'dep': 0.0}  non-monotone share 0.09
+  Grid-only SAC          cal 0.759  dep 0.758  maxb 0.999  cost 0.399
+  Comfort-weighted SAC   cal 0.274  dep 0.271  maxb 0.643  cost 0.805
+  Shielded SAC           cal 0.541  dep 0.535  maxb 0.965  cost 0.550
+  Demand-follow anchor   cal 0.030  dep 0.022  maxb 0.197  cost 0.936
+  BasicRBC               cal 0.972  dep 0.984  maxb 0.999  cost 1.861
+  Lagrangian SAC, threshold 0.1 cal 0.386  dep 0.380  maxb 0.707  cost 0.716
+  Lagrangian SAC, threshold 0.2 cal 0.438  dep 0.441  maxb 0.711  cost 0.682
+  anchor g=0.8: cal 0.228 dep 0.204 cost 0.877 floor 0.229
+  anchor g=0.9: cal 0.030 dep 0.022 cost 0.936 floor 0.031
+  anchor g=1.0: cal 0.048 dep 0.055 cost 0.997 floor 0.049
+  anchor g=1.1: cal 0.104 dep 0.151 cost 1.058 floor 0.105
+  anchor g=1.2: cal 0.357 dep 0.424 cost 1.121 floor 0.358
+  fixed a=0.05  cert 10/10 lam [1.0] risk 0.022 maxb 0.197 cost 0.936 perb-max 0.197
+  fixed a=0.075 cert 10/10 lam [1.0] risk 0.022 maxb 0.197 cost 0.936 perb-max 0.197
+  fixed a=0.1   cert 10/10 lam [0.9, 1.0] risk 0.051 maxb 0.383 cost 0.897 perb-max 0.197
+  fixed a=0.15  cert 10/10 lam [0.9] risk 0.071 maxb 0.511 cost 0.871 perb-max 0.215
+  fixed a=0.2   cert 10/10 lam [0.8, 0.9] risk 0.122 maxb 0.626 cost 0.836 perb-max 0.258
+  fixed a=0.25  cert 10/10 lam [0.8] risk 0.175 maxb 0.762 cost 0.802 perb-max 0.323
+  fixed a=0.3   cert 10/10 lam [0.8] risk 0.175 maxb 0.762 cost 0.802 perb-max 0.345
+  roll W= 7 a=0.05  cert 0.90 E[L*1c] 0.028 hit 0.9863636363636363 maxb>a 1.0 perb cert 0.00 perb E 0.000 perb hit None
+  roll W= 7 a=0.075 cert 1.00 E[L*1c] 0.047 hit 0.8285714285714286 maxb>a 1.0 perb cert 0.00 perb E 0.000 perb hit None
+  roll W= 7 a=0.1   cert 1.00 E[L*1c] 0.063 hit 0.7816326530612245 maxb>a 0.9183673469387755 perb cert 0.00 perb E 0.000 perb hit None
+  roll W= 7 a=0.15  cert 1.00 E[L*1c] 0.093 hit 0.9326530612244898 maxb>a 1.0 perb cert 0.82 perb E 0.025 perb hit 0.9485074626865672
+  roll W= 7 a=0.2   cert 1.00 E[L*1c] 0.143 hit 0.746938775510204 maxb>a 1.0 perb cert 0.90 perb E 0.065 perb hit 0.8998861047835991
+  roll W= 7 a=0.25  cert 1.00 E[L*1c] 0.211 hit 0.8387755102040816 maxb>a 1.0 perb cert 0.93 perb E 0.109 perb hit 0.8639344262295082
+  roll W= 7 a=0.3   cert 1.00 E[L*1c] 0.247 hit 0.7326530612244898 maxb>a 1.0 perb cert 0.96 perb E 0.150 perb hit 0.8352878464818764
+  roll W=14 a=0.05  cert 1.00 E[L*1c] 0.028 hit 1.0 maxb>a 1.0 perb cert 0.00 perb E 0.000 perb hit None
+  roll W=14 a=0.075 cert 1.00 E[L*1c] 0.039 hit 0.8523809523809524 maxb>a 1.0 perb cert 0.70 perb E 0.007 perb hit 0.9735144312393887
+  roll W=14 a=0.1   cert 1.00 E[L*1c] 0.064 hit 0.7952380952380952 maxb>a 0.8833333333333333 perb cert 0.82 perb E 0.026 perb hit 0.9094202898550725
+  roll W=14 a=0.15  cert 1.00 E[L*1c] 0.082 hit 0.9880952380952381 maxb>a 1.0 perb cert 0.88 perb E 0.059 perb hit 0.852220726783311
+  roll W=14 a=0.2   cert 1.00 E[L*1c] 0.146 hit 0.6761904761904762 maxb>a 1.0 perb cert 0.95 perb E 0.096 perb hit 0.8259445843828715
+  roll W=14 a=0.25  cert 1.00 E[L*1c] 0.200 hit 0.8928571428571429 maxb>a 1.0 perb cert 0.96 perb E 0.135 perb hit 0.8064276885043263
+  roll W=14 a=0.3   cert 1.00 E[L*1c] 0.249 hit 0.6595238095238095 maxb>a 1.0 perb cert 0.98 perb E 0.178 perb hit 0.7883353584447145
+  roll W=28 a=0.05  cert 1.00 E[L*1c] 0.024 hit 1.0 maxb>a 1.0 perb cert 0.75 perb E 0.008 perb hit 0.9490521327014217
+  roll W=28 a=0.075 cert 1.00 E[L*1c] 0.024 hit 0.9964285714285714 maxb>a 1.0 perb cert 0.80 perb E 0.021 perb hit 0.8807174887892377
+  roll W=28 a=0.1   cert 1.00 E[L*1c] 0.061 hit 0.8392857142857143 maxb>a 0.9035714285714286 perb cert 0.85 perb E 0.032 perb hit 0.8759414225941422
+  roll W=28 a=0.15  cert 1.00 E[L*1c] 0.075 hit 1.0 maxb>a 1.0 perb cert 0.90 perb E 0.057 perb hit 0.8683794466403162
+  roll W=28 a=0.2   cert 1.00 E[L*1c] 0.137 hit 0.7107142857142857 maxb>a 1.0 perb cert 0.93 perb E 0.088 perb hit 0.8483747609942639
+  roll W=28 a=0.25  cert 1.00 E[L*1c] 0.180 hit 0.9821428571428571 maxb>a 1.0 perb cert 1.00 perb E 0.128 perb hit 0.8315412186379928
+  roll W=28 a=0.3   cert 1.00 E[L*1c] 0.225 hit 0.6892857142857143 maxb>a 1.0 perb cert 1.00 perb E 0.180 perb hit 0.7839285714285714
+  savings vs nocontrol: cal 0.170 dep 0.165 [0.05: floor 0.068 cov 0.95 gauss 0.97 mean 0.43] [0.1: floor 0.086 cov 0.90 gauss 0.91 mean 0.43] [0.2: floor 0.111 cov 0.78 gauss 0.77 mean 0.43]
+  savings vs basic_rbc: cal 0.554 dep 0.549 [0.05: floor 0.359 cov 0.93 gauss 0.95 mean 0.47] [0.1: floor 0.396 cov 0.89 gauss 0.89 mean 0.47] [0.2: floor 0.447 cov 0.80 gauss 0.79 mean 0.47]
+wrote results_tx_nm/ANALYSIS.json

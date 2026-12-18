@@ -1,0 +1,22 @@
+#!/bin/bash
+#SBATCH --job-name=hcin-ours
+#SBATCH --partition=dg50
+#SBATCH --gres=gpu:1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=8G
+#SBATCH --time=02:00:00
+#SBATCH --array=0-14%2            # ours x 5 seeds x 3 alphas on phase_1 (QOS caps ~2 concurrent)
+#SBATCH --output=/data$HOME/hcin-smartgrid/logs/%x_%A_%a.out
+
+set -euo pipefail
+ROOT=/data$HOME/hcin-smartgrid
+PY="$ROOT/envs/cl/bin/python"
+SEEDS=(0 1 2 3 4); ALPHAS=(0.1 0.15 0.2)
+i=$SLURM_ARRAY_TASK_ID
+SEED=${SEEDS[$(( i / 3 ))]}; ALPHA=${ALPHAS[$(( i % 3 ))]}
+
+echo "[$i] ours seed=$SEED alpha=$ALPHA host=$(hostname) $(date)"
+"$PY" -u "$ROOT/code/experiments/train_eval.py" \
+    --algo ours --seed "$SEED" --schema citylearn_challenge_2023_phase_1 \
+    --alpha "$ALPHA" --train_episodes 25 --n_lambda 11 \
+    --output_dir "$ROOT/results"

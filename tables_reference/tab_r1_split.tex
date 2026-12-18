@@ -1,0 +1,17 @@
+\begin{tabular}{llrrrrrrrr}
+\toprule
+ & & \multicolumn{4}{c}{Counterfactual rolling windows} & \multicolumn{4}{c}{Realised-state chained weeks}\\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+Set. & Anchor load & Risk, CRC & Risk, split & Cost, CRC & Cost, split & Risk, CRC & Risk, split & Cost, CRC & Cost, split\\
+\midrule
+M & ideal load & 0.088 & 0.084 & 0.932 & 0.932 & 0.097 & 0.096 & 0.926 & 0.925\\
+ & estimate & 0.083 & 0.103 & 0.909 & 0.917 & 0.088 & 0.099 & 0.914 & 0.905\\
+ & estimate $\times0.85$ & 0.111 & 0.117 & 0.859 & 0.917 & 0.119 & 0.112 & 0.864 & 0.922\\
+ & estimate $\times1.15$ & 0.244 & 0.120 & 1.050 & 0.960 & 0.237 & 0.131 & 1.050 & 0.969\\
+\midrule
+T & ideal load & 0.148 & 0.134 & 0.824 & 0.832 & 0.162 & 0.153 & 0.816 & 0.820\\
+ & estimate & 0.169 & 0.136 & 0.843 & 0.882 & 0.166 & 0.149 & 0.847 & 0.868\\
+ & estimate $\times0.85$ & 0.483 & 0.093 & 0.824 & 0.952 & 0.482 & 0.095 & 0.823 & 0.955\\
+ & estimate $\times1.15$ & 0.124 & 0.119 & 0.822 & 0.830 & 0.137 & 0.127 & 0.809 & 0.819\\
+\bottomrule
+\end{tabular}
