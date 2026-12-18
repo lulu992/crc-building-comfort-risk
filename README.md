@@ -38,3 +38,7 @@ python experiments/verify_tables.py      # 1. every table and number macro regen
 
 Paths of the original compute directory inside the result files are written relative to the repository root.
 Figures 1 and 2 of the Supplementary Material are schematics and are not generated from data.
+
+## License
+
+MIT (see [`LICENSE`](LICENSE)). The CityLearn data sets keep their own licence.
